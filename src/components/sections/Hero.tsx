@@ -8,6 +8,7 @@ import { Heart, ArrowRight, Shield, Users, Stethoscope,
          Play, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { getHeroData } from "@/data/data";
+import heroImage from "@/assets/hero.png";
 
 const ICON_MAP: Record<string, React.ElementType> = {
   Shield, Users, Stethoscope, Heart,
@@ -52,7 +53,7 @@ export function Hero() {
         aria-hidden
       >
         <Image
-          src={hero.backgroundImage}
+          src={heroImage}
           alt={hero.backgroundImageAlt}
           fill
           priority
@@ -80,8 +81,15 @@ export function Hero() {
         style={{ y: contentY, opacity }}
         className="container relative z-10 py-20 md:py-28"
       >
-        <div className="max-w-3xl">
-          {/* Eyebrow */}
+        <div className="max-w-3xl"
+      style={{
+      background: "linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 100%)",
+     
+      
+        padding: "50px",
+      borderRadius: "10%"
+    }} >
+              {/* Eyebrow */}
           <motion.div
             custom={0}
             variants={fadeUp}
