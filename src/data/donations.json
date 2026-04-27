@@ -1,0 +1,298 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "description": "Donation content and configuration for Bravehearts of Ethiopia Cancer Foundation"
+  },
+
+  "pageHeader": {
+    "eyebrow": "Make a Difference Today",
+    "headline": "Your Gift Gives Cancer Patients a Fighting Chance",
+    "subheadline": "Every contribution — large or small — directly funds cancer screening, patient navigation, caregiver training, and the medications that make dignified care possible across Ethiopia."
+  },
+
+  "trustIndicators": [
+    {
+      "id": "trust-1",
+      "label": "Ministry of Justice Registered",
+      "sublabel": "NGO No. 4521/2019",
+      "icon": "Shield"
+    },
+    {
+      "id": "trust-2",
+      "label": "100% Secure Donations",
+      "sublabel": "SSL encrypted & PCI compliant",
+      "icon": "Lock"
+    },
+    {
+      "id": "trust-3",
+      "label": "87% Program Ratio",
+      "sublabel": "87 cents of every dollar reaches patients",
+      "icon": "PieChart"
+    },
+    {
+      "id": "trust-4",
+      "label": "Clean Audit Record",
+      "sublabel": "5 consecutive years — BDO Ethiopia",
+      "icon": "CheckCircle"
+    }
+  ],
+
+  "tiers": [
+    {
+      "id": "tier-1",
+      "amount": 25,
+      "currency": "USD",
+      "label": "Supporter",
+      "description": "A meaningful first step in the fight against cancer in Ethiopia.",
+      "impact": "Funds a complete cancer screening for one community member, including clinical examination, documentation, and referral if needed.",
+      "impactIcon": "Stethoscope",
+      "featured": false,
+      "color": "neutral"
+    },
+    {
+      "id": "tier-2",
+      "amount": 50,
+      "currency": "USD",
+      "label": "Advocate",
+      "description": "Double the impact. Help two families access the care they need.",
+      "impact": "Covers two complete cancer screenings, or funds one month of transport allowance for a patient in active chemotherapy.",
+      "impactIcon": "Users",
+      "featured": false,
+      "color": "brand"
+    },
+    {
+      "id": "tier-3",
+      "amount": 100,
+      "currency": "USD",
+      "label": "Champion",
+      "description": "A transformative gift that changes lives directly and immediately.",
+      "impact": "Covers one month of full patient navigation services for a newly diagnosed cancer patient, including counseling, transport, and medication support.",
+      "impactIcon": "Heart",
+      "featured": true,
+      "color": "brand",
+      "badge": "Most Popular"
+    },
+    {
+      "id": "tier-4",
+      "amount": 250,
+      "currency": "USD",
+      "label": "Guardian",
+      "description": "Sponsor a full community health education workshop.",
+      "impact": "Funds a complete 90-minute cancer awareness workshop for 60 community members, including printed materials, facilitation, and screening referrals.",
+      "impactIcon": "BookOpen",
+      "featured": false,
+      "color": "health"
+    },
+    {
+      "id": "tier-5",
+      "amount": 500,
+      "currency": "USD",
+      "label": "Protector",
+      "description": "Fund a full month of home-based palliative care for a terminal patient.",
+      "impact": "Covers one month of caregiver training support, medication supply, and nurse supervisory visits for a terminal cancer patient receiving home-based care.",
+      "impactIcon": "Home",
+      "featured": false,
+      "color": "action"
+    },
+    {
+      "id": "tier-6",
+      "amount": 1000,
+      "currency": "USD",
+      "label": "Lifeline",
+      "description": "A major gift that sustains our most critical work.",
+      "impact": "Sponsors one patient through a complete surgery at a partner hospital, including pre-op care, the procedure, medication, and two weeks of post-operative navigation.",
+      "impactIcon": "Activity",
+      "featured": false,
+      "color": "brand",
+      "badge": "High Impact"
+    }
+  ],
+
+  "frequencyOptions": [
+    {
+      "id": "freq-1",
+      "value": "one-time",
+      "label": "One-Time",
+      "description": "Give once, make an immediate impact."
+    },
+    {
+      "id": "freq-2",
+      "value": "monthly",
+      "label": "Monthly",
+      "description": "Become a sustained partner in our mission.",
+      "badge": "10% more impact"
+    },
+    {
+      "id": "freq-3",
+      "value": "annually",
+      "label": "Annually",
+      "description": "A significant gift with lasting effect."
+    }
+  ],
+
+  "paymentMethods": [
+    {
+      "id": "pm-1",
+      "name": "Credit / Debit Card",
+      "icon": "CreditCard",
+      "description": "Visa, Mastercard, American Express",
+      "available": true
+    },
+    {
+      "id": "pm-2",
+      "name": "Chapa",
+      "icon": "Smartphone",
+      "description": "Ethiopia's leading payment platform",
+      "available": true
+    },
+    {
+      "id": "pm-3",
+      "name": "Telebirr",
+      "icon": "Phone",
+      "description": "Pay with your Ethio Telecom account",
+      "available": true
+    },
+    {
+      "id": "pm-4",
+      "name": "Bank Transfer",
+      "icon": "Building",
+      "description": "Commercial Bank of Ethiopia",
+      "available": true
+    },
+    {
+      "id": "pm-5",
+      "name": "PayPal",
+      "icon": "Globe",
+      "description": "International donors",
+      "available": true
+    }
+  ],
+
+  "bankDetails": {
+    "bankName": "Commercial Bank of Ethiopia",
+    "accountName": "Bravehearts of Ethiopia Cancer Foundation",
+    "accountNumber": "1000XXXXXXXXXX",
+    "branch": "Bole Branch, Addis Ababa",
+    "swiftCode": "CBETETAA",
+    "currency": "ETB and USD accounts available"
+  },
+
+  "impactCalculator": {
+    "headline": "See Your Impact",
+    "description": "Move the slider to see exactly what your gift accomplishes.",
+    "milestones": [
+      { "amount": 10, "impact": "Provides educational materials for 5 community members" },
+      { "amount": 25, "impact": "Funds one complete cancer screening for a community member" },
+      { "amount": 50, "impact": "Covers transport for a patient through one month of chemotherapy" },
+      { "amount": 100, "impact": "One month of full patient navigation for a newly diagnosed patient" },
+      { "amount": 250, "impact": "Sponsors a full community cancer awareness workshop for 60 people" },
+      { "amount": 500, "impact": "One month of home-based palliative care with medication and nurse visits" },
+      { "amount": 1000, "impact": "Sponsors a patient through complete cancer surgery and recovery" },
+      { "amount": 5000, "impact": "Equips a mobile screening clinic for one full month of community camps" },
+      { "amount": 10000, "impact": "Trains a full cohort of 30 community health advocates for one year" }
+    ]
+  },
+
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "Is my donation tax-deductible?",
+      "answer": "Donations made by Ethiopian residents may be eligible for deductions under the Federal Income Tax Proclamation. International donors should consult their local tax authority. We provide official donation receipts for all gifts."
+    },
+    {
+      "id": "faq-2",
+      "question": "How is my donation used?",
+      "answer": "87% of every donation goes directly to our programs — cancer screening, patient navigation, community education, and palliative care. 8% covers administrative costs and 5% goes to fundraising. We publish full audited financial statements annually."
+    },
+    {
+      "id": "faq-3",
+      "question": "Can I donate in Ethiopian Birr?",
+      "answer": "Yes. We accept donations in ETB via Chapa, Telebirr, and direct bank transfer to our Commercial Bank of Ethiopia account. All international currencies are also welcome."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can I direct my gift to a specific program?",
+      "answer": "Yes. During the donation process, you can designate your gift to Early Detection & Screening, Patient Support, Awareness & Education, or Palliative Care. Undesignated gifts are directed where the need is greatest."
+    },
+    {
+      "id": "faq-5",
+      "question": "How do I set up a recurring monthly donation?",
+      "answer": "Select 'Monthly' as your donation frequency during checkout. Your card or payment method will be charged on the same date each month. You can cancel or modify your recurring gift at any time by contacting us."
+    },
+    {
+      "id": "faq-6",
+      "question": "Can my company make a donation or become a corporate partner?",
+      "answer": "Absolutely. We welcome corporate donations, grants, and strategic partnerships. Please contact our Partnerships team at partnerships@braveheartsethiopia.org to discuss options including cause marketing, employee giving programs, and matching gift initiatives."
+    },
+    {
+      "id": "faq-7",
+      "question": "Will I receive a receipt for my donation?",
+      "answer": "Yes. An official donation receipt is sent to your email address within 24 hours of a successful transaction. For bank transfers, please email your transfer confirmation to donations@braveheartsethiopia.org to receive your receipt."
+    },
+    {
+      "id": "faq-8",
+      "question": "Is it safe to donate online?",
+      "answer": "All online transactions are processed through PCI-compliant payment gateways with SSL encryption. We do not store your payment card details on our servers. Your financial information is completely secure."
+    }
+  ],
+
+  "otherWaysToGive": [
+    {
+      "id": "owg-1",
+      "title": "Fundraise for Us",
+      "description": "Create a personal fundraising page for your birthday, a sporting event, or any occasion. Your friends and family can donate directly to your campaign.",
+      "icon": "TrendingUp",
+      "href": "/contact#fundraise"
+    },
+    {
+      "id": "owg-2",
+      "title": "Legacy Giving",
+      "description": "Leave a lasting impact by including Bravehearts in your estate plan. A legacy gift ensures our work continues for generations.",
+      "icon": "BookHeart",
+      "href": "/contact#legacy"
+    },
+    {
+      "id": "owg-3",
+      "title": "Corporate Partnership",
+      "description": "Partner with us through employee giving, cause marketing, or grant funding. We design meaningful partnerships that align with your CSR goals.",
+      "icon": "Building2",
+      "href": "/contact#partner"
+    },
+    {
+      "id": "owg-4",
+      "title": "Donate Supplies",
+      "description": "We accept in-kind donations of medical supplies, medications, office equipment, and educational materials. Contact us for our current needs list.",
+      "icon": "Package",
+      "href": "/contact#supplies"
+    }
+  ],
+
+  "monthlyProgram": {
+    "name": "Bravehearts Circle",
+    "headline": "Join the Bravehearts Circle",
+    "subheadline": "Monthly donors are the foundation of our work. By giving every month, you provide the predictable funding that allows us to plan, hire, and act — not just react.",
+    "benefits": [
+      "Exclusive quarterly impact reports showing exactly how your gifts are used",
+      "Direct access to our programs team for questions and conversations",
+      "Invitation to annual virtual donor gathering with our medical team",
+      "Priority notification of new programs and expansion news",
+      "Recognition in our annual report (optional)"
+    ],
+    "ctaLabel": "Become a Monthly Donor",
+    "minimumAmount": 10,
+    "currency": "USD"
+  },
+
+  "donationConfirmation": {
+    "headline": "Thank You. You Are Making a Difference.",
+    "body": "Your donation has been received. You will receive a confirmation email within 24 hours. On behalf of our patients, our team, and the thousands of families you are helping — thank you.",
+    "shareMessage": "I just donated to Bravehearts of Ethiopia Cancer Foundation. Join me in fighting cancer in Ethiopia.",
+    "shareUrl": "https://braveheartsethiopia.org/donate",
+    "nextSteps": [
+      "Watch your inbox for your official donation receipt",
+      "Follow us on social media for patient stories and program updates",
+      "Share our mission with friends and family who care about global health"
+    ]
+  }
+}

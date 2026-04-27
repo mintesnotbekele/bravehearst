@@ -1,0 +1,226 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "description": "Team and leadership data for Bravehearts of Ethiopia Cancer Foundation"
+  },
+
+  "pageHeader": {
+    "eyebrow": "Our People",
+    "headline": "Led by Compassion. Driven by Expertise.",
+    "subheadline": "Our team combines deep clinical expertise, public health experience, and lived connection to the communities we serve."
+  },
+
+  "leadership": [
+    {
+      "id": "team-1",
+      "name": "Dr. Yonas Tesfaye",
+      "role": "Executive Director & Co-Founder",
+      "department": "Leadership",
+      "bio": "A practicing oncologist with 20 years of experience at Tikur Anbessa Specialized Hospital, Dr. Tesfaye founded Bravehearts after witnessing too many preventable cancer deaths in his clinic. He holds an MD from Addis Ababa University and an MPH from Johns Hopkins Bloomberg School of Public Health. Under his leadership, the Foundation has grown from a two-person operation to a team of 85 staff and volunteers across 14 regions.",
+      "shortBio": "Oncologist and co-founder with 20 years of clinical experience and an MPH from Johns Hopkins.",
+      "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=85",
+      "imageAlt": "Dr. Yonas Tesfaye, Executive Director of Bravehearts of Ethiopia",
+      "credentials": ["MD, Addis Ababa University", "MPH, Johns Hopkins Bloomberg School of Public Health", "Fellow, African Cancer Foundation"],
+      "languages": ["Amharic", "English", "French"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/yonas-tesfaye-md",
+        "email": "yonas@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-2",
+      "name": "Dr. Hirut Bekele",
+      "role": "Medical Director & Co-Founder",
+      "department": "Leadership",
+      "bio": "Dr. Hirut is a gynecologic oncologist who co-founded Bravehearts after witnessing the devastating impact of late-stage cervical cancer diagnoses on Ethiopian women. She leads our clinical programs, oversees our medical protocols, and personally trains the nurses who staff our mobile screening clinics. She holds an MD from the University of Gondar and completed her fellowship in gynecologic oncology in Nairobi.",
+      "shortBio": "Gynecologic oncologist and co-founder. Leads all clinical programs and medical training.",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=85",
+      "imageAlt": "Dr. Hirut Bekele, Medical Director of Bravehearts of Ethiopia",
+      "credentials": ["MD, University of Gondar", "Fellowship, Gynecologic Oncology — Nairobi Hospital", "WHO Cancer Control Technical Advisor"],
+      "languages": ["Amharic", "English", "Swahili"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/hirut-bekele-md",
+        "email": "hirut@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-3",
+      "name": "Selamawit Desta",
+      "role": "Director of Programs",
+      "department": "Leadership",
+      "bio": "With 15 years in global health program management across Ethiopia, Kenya, and Uganda, Selamawit oversees all four of our core programs. She has a gift for translating clinical priorities into practical, scalable community interventions. She previously led health programs for MSF Ethiopia and holds an MPH from the University of Cape Town.",
+      "shortBio": "Global health program manager with 15 years across East Africa. MPH, University of Cape Town.",
+      "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=85",
+      "imageAlt": "Selamawit Desta, Director of Programs at Bravehearts of Ethiopia",
+      "credentials": ["MPH, University of Cape Town", "Certified Health Program Manager — Global Health Council", "Former MSF Ethiopia Health Program Lead"],
+      "languages": ["Amharic", "English", "Oromo"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/selamawit-desta",
+        "email": "selamawit@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-4",
+      "name": "Fitsum Haile",
+      "role": "Director of Finance & Operations",
+      "department": "Leadership",
+      "bio": "Fitsum brings 12 years of nonprofit financial management experience, including six years with the International Rescue Committee Ethiopia. He is responsible for financial transparency, donor reporting, and operational efficiency across all our offices. Bravehearts has maintained a clean audit record for five consecutive years under his leadership.",
+      "shortBio": "12 years nonprofit finance leadership. Former IRC Ethiopia. Five consecutive clean audits.",
+      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=85",
+      "imageAlt": "Fitsum Haile, Director of Finance and Operations at Bravehearts of Ethiopia",
+      "credentials": ["BSc, Accounting — Addis Ababa University", "Certified Nonprofit Financial Manager", "Former IRC Ethiopia Finance Director"],
+      "languages": ["Amharic", "English", "Tigrinya"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/fitsum-haile",
+        "email": "fitsum@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-5",
+      "name": "Mekdes Alemu",
+      "role": "Director of Communications & Fundraising",
+      "department": "Leadership",
+      "bio": "Mekdes leads our external communications, digital presence, and fundraising strategy. A former journalist with EBC (Ethiopian Broadcasting Corporation), she brings powerful storytelling skills to our mission — crafting the narratives that connect donors, partners, and patients. She has grown our annual fundraising revenue by 280% since joining in 2021.",
+      "shortBio": "Former EBC journalist. Grew annual fundraising by 280% since 2021.",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=85",
+      "imageAlt": "Mekdes Alemu, Director of Communications at Bravehearts of Ethiopia",
+      "credentials": ["BA, Journalism — Addis Ababa University", "Digital Fundraising Certification — GlobalGiving", "Former EBC Senior Correspondent"],
+      "languages": ["Amharic", "English", "Oromo"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/mekdes-alemu",
+        "twitter": "https://twitter.com/mekdesalemu",
+        "email": "mekdes@braveheartsethiopia.org"
+      }
+    }
+  ],
+
+  "staff": [
+    {
+      "id": "team-6",
+      "name": "Nurse Senait Girma",
+      "role": "Head of Patient Navigation",
+      "department": "Patient Services",
+      "bio": "Senait leads our team of 28 patient navigators across four cities. A registered nurse with 10 years of oncology experience, she has personally navigated over 400 patients through their cancer journeys. Her calm, empathetic presence has made her the most requested navigator at our Addis Ababa office.",
+      "shortBio": "Head of Patient Navigation. Registered oncology nurse. Personally navigated 400+ patients.",
+      "image": "https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?w=400&q=85",
+      "imageAlt": "Nurse Senait Girma, Head of Patient Navigation at Bravehearts of Ethiopia",
+      "credentials": ["BSN, Mekelle University", "Oncology Nursing Certification", "Palliative Care Training — APCA"],
+      "languages": ["Amharic", "Tigrinya", "English"],
+      "social": {
+        "email": "senait@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-7",
+      "name": "Dr. Bereket Tadesse",
+      "role": "Head of Screening Programs",
+      "department": "Medical",
+      "bio": "Dr. Bereket manages our six mobile screening clinics and coordinates all community screening camps. A general practitioner with specialized training in early cancer detection, he has personally screened over 6,000 patients in the past three years. He has trained more than 80 nurses in clinical breast examination and cervical cancer screening protocols.",
+      "shortBio": "Manages 6 mobile clinics. Has personally screened 6,000+ patients. Trained 80+ nurses.",
+      "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&q=85",
+      "imageAlt": "Dr. Bereket Tadesse, Head of Screening Programs at Bravehearts of Ethiopia",
+      "credentials": ["MD, Jimma University", "Cancer Screening Specialist Certification — IARC", "Community Health Leadership — Harvard Global Health"],
+      "languages": ["Amharic", "Oromo", "English"],
+      "social": {
+        "email": "bereket@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-8",
+      "name": "Tigist Worku",
+      "role": "Community Education Coordinator",
+      "department": "Programs",
+      "bio": "Tigist manages our network of 320 community health advocates across all 14 regions of Ethiopia. She designs and delivers our advocate training curriculum, coordinates our school programs, and produces our Amharic and Oromo language radio content. A former teacher, she has an extraordinary ability to make complex medical information accessible and culturally resonant.",
+      "shortBio": "Manages 320 community advocates. Former teacher. Produces multi-language cancer education content.",
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&q=85",
+      "imageAlt": "Tigist Worku, Community Education Coordinator at Bravehearts of Ethiopia",
+      "credentials": ["BA, Education — Bahir Dar University", "Health Communication Certification — Johns Hopkins", "Community Development Specialist"],
+      "languages": ["Amharic", "Oromo", "English"],
+      "social": {
+        "email": "tigistw@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-9",
+      "name": "Abebe Demissie",
+      "role": "Palliative Care Program Manager",
+      "department": "Programs",
+      "bio": "Abebe designed and built our Caregiver & Palliative Care Training program from the ground up. With a background in social work and training from the African Palliative Care Association, he has trained nearly 900 family caregivers to provide dignified home-based care. His approach combines clinical training with deep spiritual and emotional sensitivity.",
+      "shortBio": "Built palliative care program from scratch. Trained 900 caregivers. APCA certified trainer.",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=85",
+      "imageAlt": "Abebe Demissie, Palliative Care Program Manager at Bravehearts of Ethiopia",
+      "credentials": ["BSW, Social Work — Addis Ababa University", "Palliative Care Trainer Certification — APCA", "Grief Counseling Certification"],
+      "languages": ["Amharic", "English"],
+      "social": {
+        "email": "abebe@braveheartsethiopia.org"
+      }
+    },
+    {
+      "id": "team-10",
+      "name": "Yeshi Hailu",
+      "role": "Grants & Partnerships Manager",
+      "department": "Operations",
+      "bio": "Yeshi manages relationships with our institutional donors, writes our grant proposals, and coordinates due diligence processes with international partners. Since joining in 2022, she has secured three major multi-year grants totaling over $1.2 million USD, funding the expansion of our mobile screening program and palliative care network.",
+      "shortBio": "Secured $1.2M+ in institutional grants since 2022. Manages all international partnerships.",
+      "image": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&q=85",
+      "imageAlt": "Yeshi Hailu, Grants and Partnerships Manager at Bravehearts of Ethiopia",
+      "credentials": ["MA, International Development — University of Edinburgh", "Grant Writing Professional — GPA", "Former USAID Ethiopia Project Coordinator"],
+      "languages": ["Amharic", "English", "French"],
+      "social": {
+        "linkedin": "https://linkedin.com/in/yeshi-hailu",
+        "email": "yeshi@braveheartsethiopia.org"
+      }
+    }
+  ],
+
+  "boardOfDirectors": {
+    "headline": "Board of Directors",
+    "subheadline": "Independent governance by experienced professionals committed to our mission.",
+    "members": [
+      {
+        "id": "board-1",
+        "name": "Prof. Kebede Mamo",
+        "role": "Board Chair",
+        "affiliation": "Professor of Public Health, Addis Ababa University"
+      },
+      {
+        "id": "board-2",
+        "name": "Ato Solomon Bekele",
+        "role": "Board Treasurer",
+        "affiliation": "CFO, Commercial Bank of Ethiopia (Retired)"
+      },
+      {
+        "id": "board-3",
+        "name": "Dr. Almaz Tesfaye",
+        "role": "Board Secretary",
+        "affiliation": "Pediatric Oncologist, St. Paul's Hospital"
+      },
+      {
+        "id": "board-4",
+        "name": "W/ro Tsehay Girma",
+        "role": "Board Member",
+        "affiliation": "Cancer Survivor & Patient Advocate"
+      },
+      {
+        "id": "board-5",
+        "name": "Ato Yohannes Tadesse",
+        "role": "Board Member",
+        "affiliation": "Director, USAID Ethiopia Health Office"
+      }
+    ]
+  },
+
+  "joinTeam": {
+    "headline": "Join Our Team",
+    "body": "We are always looking for passionate, skilled professionals who want to apply their expertise to one of Ethiopia's most urgent public health challenges.",
+    "ctaLabel": "View Open Positions",
+    "ctaHref": "/contact#careers",
+    "openRoles": [
+      "Patient Navigator (Hawassa)",
+      "Community Health Advocate (Mekelle)",
+      "Grant Writer (Remote/Addis Ababa)",
+      "Volunteer Coordinator (Addis Ababa)"
+    ]
+  }
+}

@@ -1,27 +1,209 @@
+/* ─────────────────────────────────────────────────────────
+   Bravehearts of Ethiopia — Global Styles
+───────────────────────────────────────────────────────── */
+
+@import "../styles/colors.css";
+
+/* Tailwind layers */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* ─── Base Reset + Defaults ─────────────────────────────── */
+@layer base {
+  /* Box sizing + smooth scrolling */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Respect reduced motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Body defaults */
+  body {
+    @apply bg-bg text-text font-sans;
+    min-height: 100vh;
+  }
+
+  /* Selection color */
+  ::selection {
+    background: color-mix(in oklab, var(--brand-500) 22%, transparent);
+    color: var(--text);
+  }
+
+  /* Links */
+  a {
+    @apply text-brand-600 underline-offset-4 decoration-2;
+    transition: color var(--duration-fast) var(--ease-out),
+                text-decoration-color var(--duration-fast) var(--ease-out);
+  }
+  a:hover {
+    @apply text-brand-700 decoration-brand-400;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-text;
+  }
+  h1 { @apply text-4xl md:text-5xl lg:text-6xl; }
+  h2 { @apply text-3xl md:text-4xl lg:text-5xl; }
+  h3 { @apply text-2xl md:text-3xl lg:text-4xl; }
+  h4 { @apply text-xl md:text-2xl lg:text-3xl; }
+  h5 { @apply text-lg md:text-xl lg:text-2xl; }
+  h6 { @apply text-base md:text-lg lg:text-xl; }
+
+  /* Paragraphs */
+  p {
+    @apply text-base md:text-lg text-text-muted leading-relaxed;
+  }
+
+  /* Lists */
+  ul, ol {
+    @apply text-base md:text-lg text-text-muted leading-relaxed;
+  }
+
+  /* Images */
+  img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Focus styles (accessibility) */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: var(--radius-xs);
+  }
+
+  /* Horizontal rule */
+  hr {
+    @apply border-border;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+/* ─── Components Layer (reusable primitives) ─────────────── */
+@layer components {
+  /* Container helper */
+  .container-prose {
+    @apply container max-w-4xl;
+  }
+
+  /* Section spacing */
+  .section {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  .section-sm {
+    @apply py-10 md:py-12 lg:py-16;
+  }
+  .section-lg {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+
+  /* Card surface */
+  .card {
+    @apply bg-bg-elevated border border-border rounded-xl shadow-sm;
+    transition: box-shadow var(--duration) var(--ease-out),
+                transform var(--duration) var(--ease-out),
+                border-color var(--duration) var(--ease-out);
+  }
+  .card:hover {
+    @apply shadow-md border-border-strong;
+    transform: translateY(-2px);
+  }
+
+  /* Glass surface */
+  .glass {
+    @apply bg-bg/70 backdrop-blur-md border border-border/60;
+  }
+
+  /* Gradient text */
+  .text-gradient-brand {
+    background: linear-gradient(135deg, var(--brand-500), var(--health-500));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-hope {
+    background: linear-gradient(135deg, var(--action-400), var(--action-600));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Divider */
+  .divider {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-border to-transparent;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+  .badge-brand {
+    @apply bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-200;
+  }
+  .badge-health {
+    @apply bg-health-100 text-health-700 dark:bg-health-900/40 dark:text-health-200;
+  }
+  .badge-action {
+    @apply bg-action-100 text-action-700 dark:bg-action-900/40 dark:text-action-200;
+  }
+  .badge-neutral {
+    @apply bg-neutral-100 text-neutral-700 dark:bg-neutral-900/40 dark:text-neutral-200;
+  }
 }
 
+/* ─── Utilities Layer (helpers) ──────────────────────────── */
 @layer utilities {
+  /* Hide scrollbar but keep scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Aspect ratios */
+  .aspect-hero {
+    aspect-ratio: 21 / 9;
+  }
+  .aspect-story {
+    aspect-ratio: 4 / 3;
+  }
+  .aspect-square {
+    aspect-ratio: 1 / 1;
+  }
+
+  /* Text balance (nice for hero lines) */
   .text-balance {
     text-wrap: balance;
+  }
+
+  /* Mask fade edges (for carousels later) */
+  .mask-fade-x {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
   }
 }

@@ -1,0 +1,179 @@
+/* ─────────────────────────────────────────────────────────
+   Bravehearts of Ethiopia — Color System (Light + Dark)
+   Healthcare • Trust • Compassion • Hope
+───────────────────────────────────────────────────────── */
+
+:root {
+  /* ─── Brand Core (Light Mode) ─────────────────────────── */
+  --brand-50:  #f0f9ff;  /* sky-50  */
+  --brand-100: #e0f2fe;  /* sky-100 */
+  --brand-200: #bae6fd;  /* sky-200 */
+  --brand-300: #7dd3fc;  /* sky-300 */
+  --brand-400: #38bdf8;  /* sky-400 */
+  --brand-500: #0ea5e9;  /* sky-500 — primary */
+  --brand-600: #0284c7;  /* sky-600 */
+  --brand-700: #0369a1;  /* sky-700 */
+  --brand-800: #075985;  /* sky-800 */
+  --brand-900: #0c4a6e;  /* sky-900 */
+
+  /* ─── Healthcare Accent (Teal/Cyan) ───────────────────── */
+  --health-50:  #ecfeff;
+  --health-100: #cffafe;
+  --health-200: #a5f3fc;
+  --health-300: #67e8f9;
+  --health-400: #22d3ee;
+  --health-500: #06b6d4;  /* health accent */
+  --health-600: #0891b2;
+  --health-700: #0e7490;
+  --health-800: #155e75;
+  --health-900: #164e63;
+
+  /* ─── Hope / Action (Warm Amber) ─────────────────────── */
+  --action-50:  #fffbeb;
+  --action-100: #fef3c7;
+  --action-200: #fde68a;
+  --action-300: #fcd34d;
+  --action-400: #fbbf24;
+  --action-500: #f59e0b;  /* CTA accent */
+  --action-600: #d97706;
+  --action-700: #b45309;
+  --action-800: #92400e;
+  --action-900: #78350f;
+
+  /* ─── Neutrals (Light) ───────────────────────────────── */
+  --neutral-0:   #ffffff;
+  --neutral-50:  #f8fafc;
+  --neutral-100: #f1f5f9;
+  --neutral-200: #e2e8f0;
+  --neutral-300: #cbd5e1;
+  --neutral-400: #94a3b8;
+  --neutral-500: #64748b;
+  --neutral-600: #475569;
+  --neutral-700: #334155;
+  --neutral-800: #1e293b;
+  --neutral-900: #0f172a;
+  --neutral-950: #020617;
+
+  /* ─── Semantic Colors (Light) ────────────────────────── */
+  --bg:            var(--neutral-0);
+  --bg-subtle:     var(--neutral-50);
+  --bg-elevated:   var(--neutral-0);
+  --text:          var(--neutral-900);
+  --text-muted:    var(--neutral-600);
+  --text-inverse:  var(--neutral-0);
+  --border:        var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --ring:          var(--brand-500);
+
+  /* ─── Feedback ───────────────────────────────────────── */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error:   #ef4444;
+  --info:    #06b6d4;
+
+  /* ─── Shadows (Light) ────────────────────────────────── */
+  --shadow-sm:  0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md:  0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-lg:  0 12px 30px rgba(15, 23, 42, 0.12);
+  --shadow-xl:  0 20px 50px rgba(15, 23, 42, 0.16);
+
+  /* ─── Radii ──────────────────────────────────────────── */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  /* ─── Spacing Scale (used via Tailwind but explicit) ─── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ─── Motion ─────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in:  cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration: 280ms;
+  --duration-slow: 420ms;
+}
+
+/* ─── Dark Mode ──────────────────────────────────────────── */
+[data-theme="dark"] {
+  /* Brand core tuned for dark */
+  --brand-50:  #082f49;
+  --brand-100: #0c4a6e;
+  --brand-200: #075985;
+  --brand-300: #0369a1;
+  --brand-400: #0284c7;
+  --brand-500: #0ea5e9;  /* primary */
+  --brand-600: #38bdf8;
+  --brand-700: #7dd3fc;
+  --brand-800: #bae6fd;
+  --brand-900: #e0f2fe;
+
+  /* Health accent */
+  --health-50:  #164e63;
+  --health-100: #155e75;
+  --health-200: #0e7490;
+  --health-300: #0891b2;
+  --health-400: #06b6d4;
+  --health-500: #22d3ee;
+  --health-600: #67e8f9;
+  --health-700: #a5f3fc;
+  --health-800: #cffafe;
+  --health-900: #ecfeff;
+
+  /* Action accent */
+  --action-50:  #78350f;
+  --action-100: #92400e;
+  --action-200: #b45309;
+  --action-300: #d97706;
+  --action-400: #f59e0b;
+  --action-500: #fbbf24;
+  --action-600: #fcd34d;
+  --action-700: #fde68a;
+  --action-800: #fef3c7;
+  --action-900: #fffbeb;
+
+  /* Neutrals (Dark) */
+  --neutral-0:   #0b1220;  /* page bg */
+  --neutral-50:  #0f172a;
+  --neutral-100: #111827;
+  --neutral-200: #1f2937;
+  --neutral-300: #334155;
+  --neutral-400: #475569;
+  --neutral-500: #64748b;
+  --neutral-600: #94a3b8;
+  --neutral-700: #cbd5e1;
+  --neutral-800: #e2e8f0;
+  --neutral-900: #f1f5f9;
+  --neutral-950: #f8fafc;
+
+  /* Semantic */
+  --bg:            var(--neutral-0);
+  --bg-subtle:     var(--neutral-50);
+  --bg-elevated:   var(--neutral-100);
+  --text:          var(--neutral-900);
+  --text-muted:    var(--neutral-600);
+  --text-inverse:  var(--neutral-0);
+  --border:        var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --ring:          var(--brand-500);
+
+  /* Shadows (Dark) */
+  --shadow-sm:  0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md:  0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg:  0 12px 30px rgba(0, 0, 0, 0.55);
+  --shadow-xl:  0 20px 50px rgba(0, 0, 0, 0.65);
+}

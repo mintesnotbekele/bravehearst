@@ -1,0 +1,177 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "description": "Patient and survivor stories for Bravehearts of Ethiopia Cancer Foundation"
+  },
+
+  "pageHeader": {
+    "eyebrow": "Stories of Courage",
+    "headline": "Every Life Matters. Every Story Inspires.",
+    "subheadline": "These are the voices of the people we serve — survivors, fighters, caregivers, and families who found hope when they needed it most. Names and photos are used with explicit written consent."
+  },
+
+  "stories": [
+    {
+      "id": "story-1",
+      "name": "Tigist Alemu",
+      "age": 38,
+      "location": "Akaki Kaliti, Addis Ababa",
+      "diagnosis": "Breast Cancer, Stage II",
+      "year": 2022,
+      "outcome": "survivor",
+      "featured": true,
+      "headline": "She Found the Lump at a Free Camp. The Rest Is a Story of Survival.",
+      "excerpt": "Tigist came to our screening camp reluctantly, pushed by her neighbor. What they found that day — a small lump she had dismissed as nothing — turned out to be Stage II breast cancer. Eighteen months later, she is cancer-free and training to become a community health advocate.",
+      "fullStory": "Tigist Alemu is a 38-year-old mother of three from Akaki Kaliti. A seamstress by trade, she works six days a week to support her family. Cancer was the last thing on her mind when her neighbor dragged her to a Bravehearts screening camp in April 2022.\n\n'I only went because she kept asking me,' she says with a laugh. 'I felt perfectly fine. I was sure there was nothing wrong.'\n\nThe nurse who examined her found a small, hard lump in her right breast. Within 24 hours, a Bravehearts navigator had connected her with Tikur Anbessa Specialized Hospital. The diagnosis: Stage II breast cancer.\n\nFor Tigist, the months that followed were a blur of fear, surgery, and chemotherapy. Her navigator, Nurse Selamawit, called her every single week. When her husband temporarily left work to care for her, Bravehearts covered their transportation costs and provided a monthly nutritional supplement package for her and her children.\n\n'I did not miss a single chemotherapy session,' she says. 'Because Nurse Selamawit made sure I had no reason to miss it.'\n\nToday, eighteen months after her diagnosis, Tigist is in complete remission. She has enrolled in our Community Health Advocate training program and plans to spend her Saturdays helping other women in Akaki Kaliti learn what she learned: that early detection is the difference between life and death.\n\n'If I had not gone to that camp,' she says, pausing, 'I do not think I would be here talking to you.'",
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600&q=85",
+      "imageAlt": "Tigist Alemu, breast cancer survivor, smiling in her home in Addis Ababa",
+      "programsUsed": ["prog-1", "prog-2"],
+      "pullQuote": "If I had not gone to that camp, I do not think I would be here talking to you.",
+      "tags": ["breast-cancer", "survivor", "early-detection", "addis-ababa"]
+    },
+    {
+      "id": "story-2",
+      "name": "Dawit Mengistu",
+      "age": 62,
+      "location": "Dire Dawa",
+      "diagnosis": "Prostate Cancer, Stage II",
+      "year": 2022,
+      "outcome": "survivor",
+      "featured": true,
+      "headline": "His Son's Insistence Led to a Diagnosis That Saved His Life",
+      "excerpt": "Dawit had been dismissing his symptoms for two years — fatigue, difficulty urinating — as simply 'getting old.' It was his son who saw the Bravehearts flyer and insisted he go. The prostate cancer was caught at Stage II. He is now in remission.",
+      "fullStory": "Dawit Mengistu is a retired schoolteacher from Dire Dawa. At 62, he was not the type to see a doctor. 'In my generation, you do not complain,' he says. 'You work and you carry on.'\n\nFor two years, Dawit had been experiencing growing fatigue and urinary difficulties. He attributed both to old age and told no one. It was his son, Bereket, who saw a Bravehearts poster at the local market advertising a free men's health screening day.\n\n'I had to beg him to come,' Bereket says. 'He said he was fine. He said it was a waste of time. I told him he was going for me, not for himself.'\n\nThe screening identified elevated PSA levels indicating potential prostate cancer. Within a week, Dawit was seen by a urologist at Dire Dawa Referral Hospital. The diagnosis: Stage II prostate cancer — serious, but treatable.\n\nBravehearts covered his medication costs and provided a monthly transport allowance for his hospital visits, which were a 40-minute drive from his home. His navigator, a young man named Samuel, visited him at home twice a month.\n\n'Samuel would sit with me for hours sometimes,' Dawit recalls. 'He listened to me. In Ethiopia, men are not supposed to be afraid. Samuel made me feel it was okay to be scared.'\n\nDawit completed his treatment course in December 2023. His latest PSA levels are within the normal range. He now volunteers at Bravehearts' Dire Dawa office every Friday morning.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=85",
+      "imageAlt": "Dawit Mengistu, prostate cancer survivor, sitting outside his home in Dire Dawa",
+      "programsUsed": ["prog-1", "prog-2"],
+      "pullQuote": "Samuel made me feel it was okay to be scared.",
+      "tags": ["prostate-cancer", "survivor", "early-detection", "dire-dawa", "mens-health"]
+    },
+    {
+      "id": "story-3",
+      "name": "Alemitu Bekele",
+      "age": 31,
+      "location": "Hawassa",
+      "diagnosis": "Cervical Cancer, Stage I",
+      "year": 2021,
+      "outcome": "survivor",
+      "featured": true,
+      "headline": "From Patient to Advocate: How Cancer Made Her a Protector of Women",
+      "excerpt": "Alemitu was 29 when she was diagnosed with Stage I cervical cancer at one of our screening camps in Hawassa. After successful treatment, she trained as a community health advocate and has since educated over 800 women in her district about cervical cancer prevention.",
+      "fullStory": "Alemitu Bekele was 29 years old and newly married when she attended a Bravehearts women's health camp in her neighborhood in Hawassa. She had heard about cervical cancer but thought it was something that happened to older women, or women who were not careful. She was wrong — but she was lucky.\n\nThe Pap smear conducted that day returned abnormal results. A follow-up biopsy confirmed early-stage cervical cancer. Because it was Stage I, Alemitu's treatment was straightforward and highly effective: a LEEP procedure followed by close monitoring.\n\n'When they told me, I was frozen,' she says. 'I was newly married. I was thinking about having children. And they were telling me I had cancer.'\n\nHer Bravehearts navigator helped her and her husband understand the diagnosis, the treatment, and crucially, the prognosis — which was excellent. The navigator also counseled them together, addressing Alemitu's husband's fears and the couple's hopes for a family.\n\nToday, three years later, Alemitu has been cancer-free for two years. She gave birth to a daughter in 2023. And every Saturday morning, she walks to community centers, schools, and women's groups throughout Hawassa to deliver the same message that the camp gave her: get screened, because early detection changes everything.\n\n'I have educated over 800 women now,' she says, a quiet pride in her voice. 'Some of them have been screened and are fine. Two of them were not fine — but they were caught early because of what I told them. That is why I keep going.'",
+      "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=85",
+      "imageAlt": "Alemitu Bekele, cervical cancer survivor and community health advocate, in Hawassa",
+      "programsUsed": ["prog-1", "prog-2", "prog-3"],
+      "pullQuote": "Two of them were not fine — but they were caught early because of what I told them. That is why I keep going.",
+      "tags": ["cervical-cancer", "survivor", "advocate", "hawassa", "womens-health"]
+    },
+    {
+      "id": "story-4",
+      "name": "Hiwot Tesfaye",
+      "age": 45,
+      "location": "Lideta, Addis Ababa",
+      "diagnosis": "Breast Cancer, Stage III",
+      "year": 2023,
+      "outcome": "ongoing",
+      "featured": false,
+      "headline": "Never Missing a Session: How a Navigator Made Chemotherapy Possible",
+      "excerpt": "Hiwot was diagnosed with Stage III breast cancer when her youngest child was just four years old. The chemotherapy schedule seemed impossible for a single mother living on a daily wage. Her patient navigator made sure she never missed a session.",
+      "fullStory": "Hiwot Tesfaye is a 45-year-old market vendor in Lideta, Addis Ababa. She raises three children alone. When she was diagnosed with Stage III breast cancer in January 2023, her first question was not about survival. It was: 'Who will care for my children while I am at the hospital?'\n\nBravehearts enrolled her immediately. Her navigator, Sister Senait, arranged for a community volunteer to stay with her children during chemotherapy days. Transport was covered. When Hiwot's income evaporated during treatment, Bravehearts provided an emergency financial support payment to cover rent for two months.\n\n'Sister Senait called me every week,' Hiwot says. 'Even when I did not want to talk. Even when I was angry. She stayed.'\n\nHiwot is currently in her final cycle of chemotherapy. Her doctors are cautiously optimistic. She has not missed a single session.\n\n'People ask me how I am still standing,' she says. 'I tell them: I am not standing alone.'",
+      "image": "https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?w=600&q=85",
+      "imageAlt": "Hiwot Tesfaye, a mother and cancer patient, at a hospital consultation in Addis Ababa",
+      "programsUsed": ["prog-2"],
+      "pullQuote": "I am not standing alone.",
+      "tags": ["breast-cancer", "ongoing", "single-mother", "chemotherapy", "addis-ababa"]
+    },
+    {
+      "id": "story-5",
+      "name": "Tesfaye Worku",
+      "age": 71,
+      "location": "Gondar",
+      "diagnosis": "Colorectal Cancer, Stage IV",
+      "year": 2022,
+      "outcome": "in-memory",
+      "featured": false,
+      "headline": "He Did Not Die Alone: The Gift of a Peaceful Farewell",
+      "excerpt": "Tesfaye was diagnosed with Stage IV colorectal cancer at 71. Curative treatment was not possible. Bravehearts trained his daughter to care for him at home, provided pain medication, and supported the family through his final months and their grief.",
+      "fullStory": "Tesfaye Worku was a farmer from outside Gondar. At 71, having worked the land his entire life, he was finally preparing for a quieter old age. The diagnosis — Stage IV colorectal cancer — came in March 2022. Curative treatment was not possible.\n\nHis daughter, Tigist, was his primary caregiver. She had no medical training. She was terrified.\n\nBravehearts' Caregiver Training Program enrolled her in a 5-day intensive course. She learned pain assessment, how to administer oral morphine, wound care, nutrition support, and how to recognize when to call for help. A nurse visited their home in Gondar monthly.\n\n'Before the training, I did not know what to do when he was in pain,' Tigist says. 'I just cried with him. After the training, I could help him. That made a difference for both of us.'\n\nTesfaye passed away peacefully at home in November 2022, surrounded by his family. He was not in pain. His daughter was with him.\n\nBravehearts provided grief counseling to Tigist for six months after his passing. She now volunteers with our caregiver training team, sharing her experience with new families facing the same road.\n\n'My father deserved dignity,' she says. 'Bravehearts made sure he had it.'",
+      "image": "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=600&q=85",
+      "imageAlt": "An elderly man sitting peacefully in his home in rural Ethiopia",
+      "programsUsed": ["prog-4"],
+      "pullQuote": "My father deserved dignity. Bravehearts made sure he had it.",
+      "tags": ["colorectal-cancer", "in-memory", "palliative-care", "gondar", "caregiver"]
+    },
+    {
+      "id": "story-6",
+      "name": "Selamawit Girma",
+      "age": 27,
+      "location": "Jimma",
+      "diagnosis": "No cancer detected — awareness program participant",
+      "year": 2023,
+      "outcome": "survivor",
+      "featured": false,
+      "headline": "She Went to Learn. She Left Knowing She Had Saved Her Neighbor's Life.",
+      "excerpt": "Selamawit attended a Bravehearts awareness workshop in Jimma out of curiosity. She learned the warning signs of cancer. Months later, she recognized those signs in her neighbor — and convinced her to get screened. Stage I cervical cancer was found. Her neighbor is in treatment today.",
+      "fullStory": "Selamawit Girma is a 27-year-old teacher's assistant in Jimma. She attended a Bravehearts community workshop in September 2023, drawn in by a flyer on the community board.\n\n'I went mostly because I was curious,' she admits. 'I had never really thought about cancer. It seemed far away from my life.'\n\nThe 90-minute workshop, led by a Bravehearts community advocate, covered the warning signs of common cancers, the importance of screening, and where to go for help. Selamawit paid close attention.\n\nThree months later, she noticed that her neighbor — a 34-year-old mother of two — had been bleeding unexpectedly between her menstrual periods for several weeks. She remembered what the workshop had taught her about cervical cancer warning signs.\n\n'I told her, you need to go and get checked. I told her what the workshop had said. She was scared but she went.'\n\nThe screening revealed Stage I cervical cancer. Her neighbor is now in treatment and expected to make a full recovery.\n\n'People think awareness is just posters and pamphlets,' Selamawit says. 'But that one workshop — that one afternoon — may have saved my neighbor's life. That is real.'",
+      "image": "https://images.unsplash.com/photo-1543269664-647163eb0875?w=600&q=85",
+      "imageAlt": "Selamawit Girma, young woman smiling outside a school in Jimma, Ethiopia",
+      "programsUsed": ["prog-3"],
+      "pullQuote": "That one workshop — that one afternoon — may have saved my neighbor's life.",
+      "tags": ["awareness", "cervical-cancer", "community", "jimma", "prevention"]
+    },
+    {
+      "id": "story-7",
+      "name": "Biruk Hailu",
+      "age": 34,
+      "location": "Gondar",
+      "diagnosis": "Caregiver — father passed from lung cancer",
+      "year": 2023,
+      "outcome": "in-memory",
+      "featured": false,
+      "headline": "A Son Who Became His Father's Doctor, Nurse, and Comfort",
+      "excerpt": "When Biruk's father was diagnosed with terminal lung cancer, Biruk quit his job in Addis Ababa and returned to Gondar. Bravehearts trained him as a caregiver and provided the medications that let his father spend his final months at home, in comfort and dignity.",
+      "fullStory": "Biruk Hailu was working as a hotel manager in Addis Ababa when his phone rang. His father, Hailu Bekele, a 68-year-old former civil servant in Gondar, had been diagnosed with Stage IV lung cancer. Biruk quit his job the next day and drove home.\n\n'There was no question,' he says. 'He is my father.'\n\nAt Gondar University Referral Hospital, the oncologist was clear: curative treatment was not possible at this stage. Palliative care — keeping Hailu comfortable and pain-free — was the goal.\n\nBravehearts' Caregiver Training team enrolled Biruk immediately. Over five days, he learned pain management, medication administration, wound care, and how to recognize emergencies. He received a supply kit and was connected to a Bravehearts nurse who checked in monthly.\n\n'The nurse, Nurse Abeba, she was incredible,' Biruk says. 'She taught me things. She also just sat with me and my father and talked to us. That meant everything.'\n\nHailu Bekele passed away at home in February 2023, with his son beside him and without pain. Bravehearts provided Biruk with grief counseling for six months.\n\n'He did not die in a hospital corridor,' Biruk says. 'He died in his bed, in his house, with me holding his hand. That is what Bravehearts gave us.'",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=85",
+      "imageAlt": "Biruk Hailu, a young man with a gentle smile, photographed in Gondar",
+      "programsUsed": ["prog-4"],
+      "pullQuote": "He died in his bed, in his house, with me holding his hand. That is what Bravehearts gave us.",
+      "tags": ["lung-cancer", "in-memory", "palliative-care", "caregiver", "gondar"]
+    },
+    {
+      "id": "story-8",
+      "name": "Mulu Haile",
+      "age": 52,
+      "location": "Akaki Kaliti, Addis Ababa",
+      "diagnosis": "Breast Cancer, Stage I",
+      "year": 2023,
+      "outcome": "survivor",
+      "featured": false,
+      "headline": "Cancer-Free in Six Months: The Power of Early Detection",
+      "excerpt": "Mulu came to a Bravehearts screening camp with no symptoms. They found a lump she had not noticed. Stage I breast cancer. Six months after surgery and medication, she is cancer-free — and the face of our early detection campaign.",
+      "fullStory": "Mulu Haile is 52 years old and works as a nurse's aide at a private clinic in Akaki Kaliti. She had heard about Bravehearts from a colleague and decided to attend a screening camp in her neighborhood — more as a professional courtesy than out of personal concern.\n\n'I work in healthcare,' she says. 'I know about cancer. But I thought I would notice if something was wrong with my own body.'\n\nShe was wrong — and fortunate to be proven so under the right circumstances. The clinical breast examination at the screening camp identified a small, firm lump in her left breast that she had never detected herself. A biopsy confirmed Stage I breast cancer.\n\n'When I heard the diagnosis, everything stopped,' she says. 'I know what cancer means. I see it at work. But hearing it about yourself is different.'\n\nBecause of the extremely early detection, Mulu's treatment was highly targeted: a lumpectomy followed by a short course of radiation. Bravehearts covered her treatment costs and provided a case manager to support her through the process.\n\nSix months after her diagnosis, Mulu's oncologist declared her cancer-free. She has since agreed to be the public face of Bravehearts' early detection campaign in Addis Ababa, appearing in radio spots and community events.\n\n'If I had waited until I felt something wrong — which is what most of us do — I would probably be facing a very different situation right now,' she says. 'I want every woman in Ethiopia to understand that.'",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=85",
+      "imageAlt": "Mulu Haile, breast cancer survivor and healthcare worker, smiling at a clinic in Addis Ababa",
+      "programsUsed": ["prog-1", "prog-2"],
+      "pullQuote": "If I had waited until I felt something wrong, I would probably be facing a very different situation.",
+      "tags": ["breast-cancer", "survivor", "early-detection", "healthcare-worker", "addis-ababa"]
+    }
+  ],
+
+  "impactSummary": {
+    "headline": "The Numbers Behind the Stories",
+    "stats": [
+      { "label": "Survivors sharing their stories publicly", "value": "47" },
+      { "label": "Average age of patients we serve", "value": "44" },
+      { "label": "Stories collected since 2019", "value": "200+" },
+      { "label": "Families supported through loss", "value": "210+" }
+    ]
+  },
+
+  "shareStory": {
+    "headline": "Has Bravehearts Impacted Your Life?",
+    "body": "We would be honored to share your story. Your experience could inspire someone to get screened, seek help, or simply know they are not alone.",
+    "ctaLabel": "Share Your Story",
+    "ctaHref": "/contact#story"
+  }
+}

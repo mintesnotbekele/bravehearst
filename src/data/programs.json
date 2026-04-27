@@ -1,0 +1,306 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "description": "Programs data for Bravehearts of Ethiopia Cancer Foundation"
+  },
+
+  "pageHeader": {
+    "eyebrow": "What We Do",
+    "headline": "Programs Built Around People",
+    "subheadline": "Our four core programs address every dimension of the cancer experience — from prevention and early detection to active treatment support and end-of-life dignity."
+  },
+
+  "problemStatement": {
+    "headline": "The Cancer Crisis in Ethiopia",
+    "statistics": [
+      {
+        "id": "ps-1",
+        "value": "60,000+",
+        "label": "New cancer cases diagnosed annually in Ethiopia",
+        "source": "WHO, 2022"
+      },
+      {
+        "id": "ps-2",
+        "value": "70%",
+        "label": "Of patients diagnosed at Stage III or IV — when survival rates drop below 30%",
+        "source": "Tikur Anbessa Hospital Report, 2023"
+      },
+      {
+        "id": "ps-3",
+        "value": "1 in 800",
+        "label": "Oncologists per patient in Ethiopia — compared to 1 in 100 in high-income countries",
+        "source": "Ethiopian Medical Journal, 2023"
+      },
+      {
+        "id": "ps-4",
+        "value": "85%",
+        "label": "Of cancer patients in rural Ethiopia never access specialist care",
+        "source": "FMOH Ethiopia, 2022"
+      }
+    ],
+    "body": "Ethiopia faces a silent cancer crisis. Limited diagnostic infrastructure, low public awareness, cultural stigma, and extreme poverty combine to make cancer a near-certain death sentence for the majority of those diagnosed. Most patients arrive at clinics only when pain becomes unbearable — by which point treatment options are limited and prognosis is poor. Bravehearts of Ethiopia exists to break this cycle."
+  },
+
+  "programs": [
+    {
+      "id": "prog-1",
+      "title": "Early Detection & Screening",
+      "slug": "early-detection",
+      "category": "Prevention",
+      "tagline": "Finding cancer before it finds patients",
+      "description": "Mobile screening clinics and community camps that bring breast, cervical, prostate, and colorectal cancer testing directly to neighborhoods, schools, and workplaces across Ethiopia.",
+      "longDescription": "Our flagship program deploys trained medical teams with mobile diagnostic equipment to conduct free cancer screenings in underserved communities. We partner with local health posts and community leaders to maximize reach and trust. Each screening event includes a full clinical examination, education session, and — where needed — immediate referral to partner hospitals. Patients who cannot afford follow-up care are enrolled in our financial assistance program automatically.",
+      "icon": "Stethoscope",
+      "image": "https://images.unsplash.com/photo-1666214280557-f1b5022eb634?w=800&q=85",
+      "imageAlt": "Medical team conducting a cancer screening at a community health post in Ethiopia",
+      "status": "active",
+      "beneficiaries": "All community members aged 25 and above",
+      "locations": ["Addis Ababa", "Dire Dawa", "Hawassa", "Mekelle", "Bahir Dar", "Adama"],
+      "frequency": "Monthly screening camps per region",
+      "stats": [
+        { "label": "Screenings completed", "value": "12,400+" },
+        { "label": "Early-stage detections", "value": "1,847" },
+        { "label": "Mobile clinics operating", "value": "6" },
+        { "label": "Partner health posts", "value": "48" }
+      ],
+      "impact": {
+        "headline": "78% of our detected cases caught at Stage I or II",
+        "body": "Compared to the national average of 30%, our program dramatically shifts the detection window — giving patients a fighting chance at full recovery.",
+        "quote": {
+          "text": "I came to the camp because my neighbor told me it was free. They found a lump I did not know was there. Six months later, after surgery and medication, I am cancer-free.",
+          "author": "Mulu Haile",
+          "location": "Akaki Kaliti, Addis Ababa"
+        }
+      },
+      "howItWorks": [
+        {
+          "step": 1,
+          "title": "Community Mobilization",
+          "description": "Local health advocates and kebele leaders announce the screening camp 2 weeks in advance through community meetings, loudspeakers, and flyers."
+        },
+        {
+          "step": 2,
+          "title": "Screening Day",
+          "description": "Participants register and receive a private clinical examination by a trained nurse or doctor. All screenings are free and confidential."
+        },
+        {
+          "step": 3,
+          "title": "Results & Referral",
+          "description": "Participants receive same-day preliminary results. Those requiring further testing are given a referral letter and escorted to partner hospitals."
+        },
+        {
+          "step": 4,
+          "title": "Follow-Up Support",
+          "description": "A dedicated case manager contacts all referred patients within 72 hours to ensure they accessed care and to enroll them in our patient support program."
+        }
+      ],
+      "cancerTypes": ["Breast", "Cervical", "Prostate", "Colorectal", "Oral"],
+      "cost": "Free to all participants",
+      "fundingNeeded": "ETB 2,500,000 annually to run 6 mobile clinics"
+    },
+    {
+      "id": "prog-2",
+      "title": "Patient Support & Navigation",
+      "slug": "patient-support",
+      "category": "Direct Care",
+      "tagline": "Walking beside patients from diagnosis to recovery",
+      "description": "Financial assistance, hospital navigation, medication access, and dedicated case management for cancer patients who cannot afford treatment or do not know how to access the system.",
+      "longDescription": "A cancer diagnosis is devastating. For families in Ethiopia who live on less than ETB 3,000 per month, it is also financially catastrophic. Our Patient Support Program assigns every enrolled patient a trained Patient Navigator — a social worker or nurse who helps them understand their diagnosis, access treatment, apply for financial assistance, and manage the emotional burden of their illness. We also provide direct cash transfers for transportation, medication, and nutrition.",
+      "icon": "HandHeart",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=85",
+      "imageAlt": "Patient navigator speaking with a patient and family member at a hospital in Addis Ababa",
+      "status": "active",
+      "beneficiaries": "Cancer patients and their primary caregivers",
+      "locations": ["Addis Ababa", "Dire Dawa", "Hawassa", "Adama"],
+      "frequency": "Continuous enrollment, year-round",
+      "stats": [
+        { "label": "Patients actively enrolled", "value": "4,823" },
+        { "label": "Patient navigators on staff", "value": "28" },
+        { "label": "Average cost covered per patient", "value": "ETB 18,400" },
+        { "label": "Treatment completion rate", "value": "84%" }
+      ],
+      "impact": {
+        "headline": "84% treatment completion vs. 41% national average",
+        "body": "Without financial and logistical support, most patients in Ethiopia abandon treatment halfway through. Our navigators close that gap — and those completions translate directly into lives saved.",
+        "quote": {
+          "text": "My navigator, Sister Senait, called me every week. When I could not afford bus fare to chemotherapy, she arranged transport. I did not miss a single session.",
+          "author": "Hiwot Tesfaye",
+          "location": "Lideta, Addis Ababa"
+        }
+      },
+      "howItWorks": [
+        {
+          "step": 1,
+          "title": "Enrollment",
+          "description": "Patients are referred by partner hospitals, screening camps, or self-refer by calling our helpline. A social worker conducts an intake assessment within 48 hours."
+        },
+        {
+          "step": 2,
+          "title": "Navigator Assignment",
+          "description": "Each patient is matched with a dedicated Patient Navigator based on cancer type, location, and language. The navigator becomes their primary point of contact."
+        },
+        {
+          "step": 3,
+          "title": "Treatment Planning",
+          "description": "The navigator works with the patient's medical team to create a support plan covering financial aid, transport, medication access, and counseling."
+        },
+        {
+          "step": 4,
+          "title": "Ongoing Support",
+          "description": "Weekly check-ins, accompaniment to hospital appointments, crisis support, and family counseling throughout the treatment journey."
+        }
+      ],
+      "servicesIncluded": [
+        "Financial assistance for treatment costs",
+        "Transport allowances to and from hospital",
+        "Medication procurement support",
+        "Nutritional supplements",
+        "Psychosocial counseling",
+        "Family caregiver support",
+        "Legal aid for insurance claims",
+        "Post-treatment survivorship planning"
+      ],
+      "cost": "Free to all enrolled patients",
+      "fundingNeeded": "ETB 8,900,000 annually to maintain current caseload"
+    },
+    {
+      "id": "prog-3",
+      "title": "Awareness & Community Education",
+      "slug": "awareness",
+      "category": "Prevention",
+      "tagline": "Turning knowledge into the first line of defense",
+      "description": "School programs, community workshops, media campaigns, and healthcare worker training designed to dramatically increase cancer literacy and reduce fear-based stigma across Ethiopia.",
+      "longDescription": "In Ethiopia, cancer is widely misunderstood — often seen as a spiritual punishment or a contagious disease. This stigma drives patients away from care and isolates families. Our Awareness Program delivers evidence-based cancer education through community health advocates, school visits, radio campaigns in Amharic and Oromo, and partnerships with religious institutions. We train teachers, pastors, imams, and women's group leaders to become trusted voices in the fight against cancer stigma.",
+      "icon": "BookOpen",
+      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=800&q=85",
+      "imageAlt": "Community health educators delivering a cancer awareness workshop to women in a community hall",
+      "status": "active",
+      "beneficiaries": "General public, students, community leaders, religious leaders",
+      "locations": ["All 14 regions of Ethiopia"],
+      "frequency": "Ongoing with quarterly campaign bursts",
+      "stats": [
+        { "label": "People educated", "value": "2.1M+" },
+        { "label": "Community advocates trained", "value": "320" },
+        { "label": "Schools participating", "value": "214" },
+        { "label": "Radio episodes broadcast", "value": "156" }
+      ],
+      "impact": {
+        "headline": "3.4x increase in voluntary screenings post-campaign",
+        "body": "In communities where our advocates operate, the rate of voluntary cancer screenings has increased by 340% — demonstrating that education directly drives life-saving behavior change.",
+        "quote": {
+          "text": "I used to think cancer was a curse from God and hide from it. After attending a Bravehearts workshop, I learned it is a disease — and I went and got screened. They found nothing, but my neighbor did, and she got treatment in time.",
+          "author": "Selamawit Girma",
+          "location": "Jimma"
+        }
+      },
+      "howItWorks": [
+        {
+          "step": 1,
+          "title": "Advocate Training",
+          "description": "We recruit and train community members — teachers, women's group leaders, barbers, religious figures — as certified Cancer Awareness Advocates through a 3-day intensive program."
+        },
+        {
+          "step": 2,
+          "title": "Community Workshops",
+          "description": "Advocates deliver standardized 90-minute workshops in Amharic, Oromo, Tigrinya, and Somali covering cancer types, warning signs, screening, and where to get help."
+        },
+        {
+          "step": 3,
+          "title": "School Programs",
+          "description": "Our school curriculum reaches students aged 14–18 with age-appropriate content about cancer prevention, healthy lifestyle, and early warning signs."
+        },
+        {
+          "step": 4,
+          "title": "Media Campaigns",
+          "description": "Quarterly radio, social media, and newspaper campaigns reinforce key messages and promote upcoming screening events across all regions."
+        }
+      ],
+      "languages": ["Amharic", "Oromo", "Tigrinya", "Somali", "English"],
+      "materials": [
+        "Community workshop curriculum (printed and digital)",
+        "School health program booklets",
+        "Radio scripts and audio recordings",
+        "Social media campaign assets",
+        "Advocate training manual"
+      ],
+      "cost": "Free to communities and schools",
+      "fundingNeeded": "ETB 3,200,000 annually to reach current scale"
+    },
+    {
+      "id": "prog-4",
+      "title": "Caregiver & Palliative Care Training",
+      "slug": "caregiver",
+      "category": "Palliative Care",
+      "tagline": "Dignity and comfort when cure is no longer possible",
+      "description": "Training and equipping family caregivers and community nurses to provide dignified, pain-managed home-based care for terminal cancer patients across Ethiopia.",
+      "longDescription": "For many Ethiopian cancer patients, especially those in rural areas or advanced stages, hospital-based care is inaccessible or no longer curative. Our Palliative Care Program trains family members and community nurses in home-based pain management, wound care, nutrition support, and emotional accompaniment. We supply essential medications including oral morphine, wound care kits, and nutritional supplements. We also provide grief counseling for bereaved families up to 12 months after loss.",
+      "icon": "Home",
+      "image": "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=800&q=85",
+      "imageAlt": "Caregiver holding the hand of an elderly cancer patient at home in a warm, dignified setting",
+      "status": "expanding",
+      "beneficiaries": "Terminal cancer patients and their family caregivers",
+      "locations": ["Addis Ababa", "Hawassa", "Bahir Dar", "Expanding to 4 more regions in 2025"],
+      "frequency": "Continuous; training cohorts every 8 weeks",
+      "stats": [
+        { "label": "Caregivers trained", "value": "890" },
+        { "label": "Patients in home care", "value": "340" },
+        { "label": "Pain management success rate", "value": "91%" },
+        { "label": "Families receiving grief support", "value": "210" }
+      ],
+      "impact": {
+        "headline": "91% of patients report adequate pain control at home",
+        "body": "Access to proper palliative care is nearly non-existent in Ethiopia. Our program ensures that even the most vulnerable patients live their final months in dignity, not agony — surrounded by family.",
+        "quote": {
+          "text": "My mother was in terrible pain and we had no money for the hospital. Bravehearts trained me to care for her at home and gave us medication. She passed peacefully surrounded by family. That is something I will carry forever.",
+          "author": "Biruk Hailu",
+          "location": "Gondar"
+        }
+      },
+      "howItWorks": [
+        {
+          "step": 1,
+          "title": "Family Caregiver Identification",
+          "description": "Through our Patient Support network, we identify terminal patients whose primary care is being provided by family members and assess their caregiving needs."
+        },
+        {
+          "step": 2,
+          "title": "5-Day Caregiver Training",
+          "description": "Family members and local nurses attend a structured training covering pain assessment, oral medication administration, wound care, nutrition, positioning, and emotional support."
+        },
+        {
+          "step": 3,
+          "title": "Home Supply Kit",
+          "description": "Trained caregivers receive a starter kit containing oral morphine (where licensed), wound dressings, nutritional supplements, and a caregiver handbook in local language."
+        },
+        {
+          "step": 4,
+          "title": "Monthly Supervisory Visits",
+          "description": "A trained nurse visits each home-care patient monthly to assess care quality, replenish supplies, and provide emotional support to the caregiver."
+        }
+      ],
+      "supplies": [
+        "Oral morphine and co-analgesics",
+        "Wound care and dressing kits",
+        "Nutritional supplement packs",
+        "Caregiver handbook (Amharic & Oromo)",
+        "Medical-grade gloves and hygiene supplies"
+      ],
+      "cost": "Free to all enrolled families",
+      "fundingNeeded": "ETB 4,100,000 annually — expanding to 4 new regions in 2025"
+    }
+  ],
+
+  "callToAction": {
+    "headline": "Help Us Reach Every Ethiopian Living With Cancer",
+    "body": "Your support directly funds screening camps, patient navigators, caregiver training, and the medications that make dignified care possible.",
+    "primaryCta": {
+      "label": "Donate to a Program",
+      "href": "/donate"
+    },
+    "secondaryCta": {
+      "label": "Volunteer With Us",
+      "href": "/contact#volunteer"
+    }
+  }
+}

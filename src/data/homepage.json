@@ -1,0 +1,269 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "description": "Homepage content for Bravehearts of Ethiopia Cancer Foundation"
+  },
+
+  "hero": {
+    "eyebrow": "Registered NGO · Ethiopia · Est. 2019",
+    "headline": "No Ethiopian Should Face Cancer Alone",
+    "subheadline": "We provide free cancer screening, treatment support, and emotional care to thousands of patients and families across Ethiopia — because early detection saves lives.",
+    "primaryCta": {
+      "label": "Support a Patient Today",
+      "href": "/donate",
+      "icon": "Heart"
+    },
+    "secondaryCta": {
+      "label": "See Our Impact",
+      "href": "/stories",
+      "icon": "ArrowRight"
+    },
+    "trustBadges": [
+      {
+        "id": "tb-1",
+        "label": "Ministry of Justice Registered",
+        "icon": "Shield"
+      },
+      {
+        "id": "tb-2",
+        "label": "4,800+ Patients Served",
+        "icon": "Users"
+      },
+      {
+        "id": "tb-3",
+        "label": "Free Cancer Screening",
+        "icon": "Stethoscope"
+      }
+    ],
+    "backgroundImage": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1920&q=85",
+    "backgroundImageAlt": "Ethiopian healthcare workers with patients at a community clinic"
+  },
+
+  "impactMetrics": {
+    "sectionLabel": "Our Impact",
+    "headline": "Five Years of Fighting Cancer in Ethiopia",
+    "subheadline": "Since 2019, we have worked relentlessly to bring world-class cancer awareness, detection, and care to every corner of Ethiopia.",
+    "metrics": [
+      {
+        "id": "metric-1",
+        "value": 4823,
+        "suffix": "+",
+        "label": "Patients Supported",
+        "description": "Individuals received direct medical, financial, or psychosocial support",
+        "icon": "Users",
+        "color": "brand"
+      },
+      {
+        "id": "metric-2",
+        "value": 12400,
+        "suffix": "+",
+        "label": "Screenings Conducted",
+        "description": "Free cancer screenings across Addis Ababa, Dire Dawa, and Hawassa",
+        "icon": "Stethoscope",
+        "color": "health"
+      },
+      {
+        "id": "metric-3",
+        "value": 78,
+        "suffix": "%",
+        "label": "Early Detection Rate",
+        "description": "Of our screened patients who received a diagnosis caught it at Stage I or II",
+        "icon": "TrendingUp",
+        "color": "action"
+      },
+      {
+        "id": "metric-4",
+        "value": 320,
+        "suffix": "+",
+        "label": "Community Volunteers",
+        "description": "Trained community health advocates delivering education across 14 regions",
+        "icon": "Heart",
+        "color": "brand"
+      },
+      {
+        "id": "metric-5",
+        "value": 14,
+        "suffix": "",
+        "label": "Regions Reached",
+        "description": "Active programs running across 14 of Ethiopia's 12 regions and 2 city administrations",
+        "icon": "MapPin",
+        "color": "health"
+      },
+      {
+        "id": "metric-6",
+        "value": 2.1,
+        "suffix": "M+",
+        "label": "People Educated",
+        "description": "Community members reached through our awareness campaigns and school programs",
+        "icon": "BookOpen",
+        "color": "action"
+      }
+    ]
+  },
+
+  "featuredStories": {
+    "sectionLabel": "Patient Stories",
+    "headline": "Real People. Real Courage.",
+    "subheadline": "Behind every statistic is a person — a mother, a father, a child — whose life was changed because someone cared enough to act. These are their stories.",
+    "ctaLabel": "Read All Stories",
+    "ctaHref": "/stories",
+    "featuredIds": ["story-1", "story-2", "story-3"]
+  },
+
+  "missionStrip": {
+    "headline": "Cancer Does Not Discriminate. Neither Do We.",
+    "body": "In Ethiopia, over 60,000 new cancer cases are diagnosed each year. The majority are detected at late stages when treatment options are limited and survival rates drop dramatically. At Bravehearts of Ethiopia, we believe access to early detection and compassionate care is a human right — not a privilege. We are closing that gap, one patient at a time.",
+    "stat": {
+      "value": "60,000+",
+      "label": "new cancer cases in Ethiopia annually",
+      "source": "WHO Cancer Country Profile, 2022"
+    },
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85",
+    "imageAlt": "Doctor consulting with a patient in a bright clinic room"
+  },
+
+  "programs": {
+    "sectionLabel": "What We Do",
+    "headline": "Comprehensive Care at Every Stage",
+    "subheadline": "From prevention to palliative care, our programs address the full cancer journey — because healing requires more than medicine.",
+    "ctaLabel": "Explore All Programs",
+    "ctaHref": "/programs",
+    "featured": ["prog-1", "prog-2", "prog-3", "prog-4"]
+  },
+
+  "partners": {
+    "sectionLabel": "Our Partners",
+    "headline": "Fighting Cancer Together",
+    "subheadline": "We work alongside leading healthcare institutions, government agencies, and global NGOs to multiply our impact.",
+    "items": [
+      {
+        "id": "partner-1",
+        "name": "Tikur Anbessa Specialized Hospital",
+        "logo": "/images/partners/tikur-anbessa.svg",
+        "website": "https://www.aau.edu.et",
+        "type": "healthcare"
+      },
+      {
+        "id": "partner-2",
+        "name": "Ethiopian Ministry of Health",
+        "logo": "/images/partners/moh-ethiopia.svg",
+        "website": "https://www.moh.gov.et",
+        "type": "government"
+      },
+      {
+        "id": "partner-3",
+        "name": "World Health Organization Ethiopia",
+        "logo": "/images/partners/who-ethiopia.svg",
+        "website": "https://www.emro.who.int/eth",
+        "type": "ngo"
+      },
+      {
+        "id": "partner-4",
+        "name": "Addis Ababa University",
+        "logo": "/images/partners/aau.svg",
+        "website": "https://www.aau.edu.et",
+        "type": "academic"
+      },
+      {
+        "id": "partner-5",
+        "name": "St. Paul's Hospital Millennium Medical College",
+        "logo": "/images/partners/st-pauls.svg",
+        "website": "https://www.sphmmc.edu.et",
+        "type": "healthcare"
+      },
+      {
+        "id": "partner-6",
+        "name": "Africa Cancer Foundation",
+        "logo": "/images/partners/acf.svg",
+        "website": "https://africacancerfoundation.org",
+        "type": "ngo"
+      },
+      {
+        "id": "partner-7",
+        "name": "USAID Ethiopia",
+        "logo": "/images/partners/usaid.svg",
+        "website": "https://www.usaid.gov/ethiopia",
+        "type": "ngo"
+      },
+      {
+        "id": "partner-8",
+        "name": "Ethiopian Red Cross Society",
+        "logo": "/images/partners/red-cross.svg",
+        "website": "https://www.ethiopianredcross.org",
+        "type": "ngo"
+      }
+    ]
+  },
+
+  "testimonials": {
+    "sectionLabel": "From Our Community",
+    "headline": "Words That Keep Us Going",
+    "items": [
+      {
+        "id": "test-1",
+        "quote": "When I was diagnosed with breast cancer, I had no idea where to turn. Bravehearts not only connected me with a specialist but paid for three months of my treatment. I am alive because of them.",
+        "author": "Tigist Alemu",
+        "role": "Breast Cancer Survivor",
+        "location": "Addis Ababa",
+        "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200&q=85",
+        "year": 2023
+      },
+      {
+        "id": "test-2",
+        "quote": "As a community health worker trained by Bravehearts, I have now educated over 800 women in my district about cervical cancer prevention. The knowledge they gave me is saving lives every day.",
+        "author": "Alemitu Bekele",
+        "role": "Community Health Advocate",
+        "location": "Hawassa",
+        "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&q=85",
+        "year": 2023
+      },
+      {
+        "id": "test-3",
+        "quote": "My father was diagnosed with prostate cancer at Stage II because of a free screening camp Bravehearts organized in our neighborhood. That early catch meant he could be treated. He is in remission now.",
+        "author": "Dawit Mengistu",
+        "role": "Family Member of Survivor",
+        "location": "Dire Dawa",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=85",
+        "year": 2022
+      }
+    ]
+  },
+
+  "getHelp": {
+    "headline": "Are You or a Loved One Facing Cancer?",
+    "body": "We are here for you. Our team provides confidential guidance on diagnosis, treatment options, financial assistance, and emotional support — at no cost to you.",
+    "ctaLabel": "Get Help Now",
+    "ctaHref": "/get-help",
+    "phone": "+251 11 550 4200",
+    "phoneLabel": "24/7 Support Line",
+    "features": [
+      {
+        "id": "gh-1",
+        "label": "Free & Confidential",
+        "icon": "Lock"
+      },
+      {
+        "id": "gh-2",
+        "label": "Available in Amharic & English",
+        "icon": "MessageCircle"
+      },
+      {
+        "id": "gh-3",
+        "label": "Response Within 24 Hours",
+        "icon": "Clock"
+      }
+    ]
+  },
+
+  "donateStrip": {
+    "headline": "Your Gift Saves Lives",
+    "body": "ETB 500 covers a full cancer screening. ETB 2,000 funds a month of counseling support. ETB 10,000 sponsors a patient through surgery. Every birr matters.",
+    "ctaLabel": "Donate Now",
+    "ctaHref": "/donate",
+    "secondaryLabel": "Other Ways to Give",
+    "secondaryHref": "/contact#fundraise",
+    "backgroundImage": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1920&q=80",
+    "backgroundImageAlt": "Healthcare worker holding a patient's hand"
+  }
+}
