@@ -1,0 +1,155 @@
+{
+  "hero": {
+    "title": "Get Involved",
+    "subtitle": "Join the fight against cancer in Ethiopia",
+    "description": "Whether you want to volunteer, partner with us, or just ask a question—we'd love to hear from you."
+  },
+  "contactMethods": [
+    {
+      "id": "general",
+      "title": "General Inquiries",
+      "description": "Questions about our work or how to get involved",
+      "icon": "mail",
+      "contact": "info@bravehearts.org",
+      "type": "email"
+    },
+    {
+      "id": "patient-support",
+      "title": "Patient Support",
+      "description": "Need help or medical assistance",
+      "icon": "phone",
+      "contact": "+251 11 XXX XXXX",
+      "type": "phone"
+    },
+    {
+      "id": "partnerships",
+      "title": "Partnerships",
+      "description": "Corporate partnerships and collaborations",
+      "icon": "briefcase",
+      "contact": "partnerships@bravehearts.org",
+      "type": "email"
+    },
+    {
+      "id": "media",
+      "title": "Media Inquiries",
+      "description": "Press and media relations",
+      "icon": "newspaper",
+      "contact": "media@bravehearts.org",
+      "type": "email"
+    }
+  ],
+  "waysToHelp": [
+    {
+      "id": "volunteer",
+      "title": "Volunteer",
+      "description": "Join our team of dedicated volunteers making a difference in patients' lives",
+      "icon": "users",
+      "benefits": [
+        "Flexible scheduling",
+        "Training provided",
+        "Make tangible impact",
+        "Join a supportive community"
+      ],
+      "cta": {
+        "text": "Apply to Volunteer",
+        "href": "#volunteer-form"
+      }
+    },
+    {
+      "id": "corporate-partner",
+      "title": "Corporate Partnership",
+      "description": "Partner with us to amplify your social impact and support our mission",
+      "icon": "building",
+      "benefits": [
+        "Brand alignment with purpose",
+        "Employee engagement opportunities",
+        "Tax-deductible contributions",
+        "Impact reporting and recognition"
+      ],
+      "cta": {
+        "text": "Explore Partnership",
+        "href": "#contact-form"
+      }
+    },
+    {
+      "id": "fundraise",
+      "title": "Fundraise",
+      "description": "Host your own fundraiser and rally your community around our cause",
+      "icon": "trending-up",
+      "benefits": [
+        "Fundraising toolkit provided",
+        "Marketing support",
+        "Dedicated support coordinator",
+        "Recognition on our website"
+      ],
+      "cta": {
+        "text": "Start a Fundraiser",
+        "href": "#contact-form"
+      }
+    },
+    {
+      "id": "healthcare-pro",
+      "title": "Healthcare Professionals",
+      "description": "Medical professionals: join our clinical network or volunteer your expertise",
+      "icon": "stethoscope",
+      "benefits": [
+        "Collaborate with global experts",
+        "Access to training programs",
+        "Continuing education credits",
+        "Make clinical impact"
+      ],
+      "cta": {
+        "text": "Join Our Network",
+        "href": "#contact-form"
+      }
+    }
+  ],
+  "offices": [
+    {
+      "city": "Addis Ababa",
+      "type": "Headquarters",
+      "address": "Bole Road, Atlas Building, 3rd Floor\nAddis Ababa, Ethiopia",
+      "phone": "+251 11 XXX XXXX",
+      "email": "addis@bravehearts.org",
+      "hours": "Mon-Fri: 8am-6pm, Sat: 9am-2pm"
+    },
+    {
+      "city": "Mekelle",
+      "type": "Regional Office",
+      "address": "Alula Aba Nega Street\nMekelle, Tigray",
+      "phone": "+251 34 XXX XXXX",
+      "email": "mekelle@bravehearts.org",
+      "hours": "Mon-Fri: 9am-5pm"
+    },
+    {
+      "city": "Bahir Dar",
+      "type": "Regional Office",
+      "address": "Near Tana Hotel\nBahir Dar, Amhara",
+      "phone": "+251 58 XXX XXXX",
+      "email": "bahirdar@bravehearts.org",
+      "hours": "Mon-Fri: 9am-5pm"
+    }
+  ],
+  "socialMedia": [
+    {
+      "platform": "Facebook",
+      "handle": "@BraveheartsEthiopia",
+      "url": "https://facebook.com/braveheartsethiopia"
+    },
+    {
+      "platform": "Twitter",
+      "handle": "@BraveheartsET",
+      "url": "https://twitter.com/braveheartsET"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@bravehearts.ethiopia",
+      "url": "https://instagram.com/bravehearts.ethiopia"
+    },
+    {
+      "platform": "LinkedIn",
+      "handle": "Bravehearts of Ethiopia",
+      "url": "https://linkedin.com/company/bravehearts-ethiopia"
+    }
+  ]
+}

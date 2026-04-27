@@ -8,7 +8,7 @@ import programsData from "@/data/programs.json";
 import storiesData from "@/data/stories.json";
 import teamData from "@/data/team.json";
 import donationsData from "@/data/donations.json";
-
+import contactData from "@/data/contact.json";
 // ─── Homepage ─────────────────────────────────────────────
 export function getHomepageData() {
   return homepageData;
@@ -110,4 +110,9 @@ export function getDonationFAQ() {
 
 export function getPaymentMethods() {
   return donationsData.paymentMethods;
+}
+
+// ─── Contacts ────────────────────────────────────────────
+export function getContactsData() {
+  return contactData;
 }

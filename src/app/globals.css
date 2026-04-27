@@ -11,6 +11,7 @@
 
 /* ─── Base Reset + Defaults ─────────────────────────────── */
 @layer base {
+
   /* Box sizing + smooth scrolling */
   *,
   *::before,
@@ -30,6 +31,7 @@
     html:focus-within {
       scroll-behavior: auto;
     }
+
     *,
     *::before,
     *::after {
@@ -56,22 +58,46 @@
   a {
     @apply text-brand-600 underline-offset-4 decoration-2;
     transition: color var(--duration-fast) var(--ease-out),
-                text-decoration-color var(--duration-fast) var(--ease-out);
+      text-decoration-color var(--duration-fast) var(--ease-out);
   }
+
   a:hover {
     @apply text-brand-700 decoration-brand-400;
   }
 
   /* Headings */
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-semibold tracking-tight text-text;
   }
-  h1 { @apply text-4xl md:text-5xl lg:text-6xl; }
-  h2 { @apply text-3xl md:text-4xl lg:text-5xl; }
-  h3 { @apply text-2xl md:text-3xl lg:text-4xl; }
-  h4 { @apply text-xl md:text-2xl lg:text-3xl; }
-  h5 { @apply text-lg md:text-xl lg:text-2xl; }
-  h6 { @apply text-base md:text-lg lg:text-xl; }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl;
+  }
+
+  h5 {
+    @apply text-lg md:text-xl lg:text-2xl;
+  }
+
+  h6 {
+    @apply text-base md:text-lg lg:text-xl;
+  }
 
   /* Paragraphs */
   p {
@@ -79,12 +105,17 @@
   }
 
   /* Lists */
-  ul, ol {
+  ul,
+  ol {
     @apply text-base md:text-lg text-text-muted leading-relaxed;
   }
 
   /* Images */
-  img, picture, video, canvas, svg {
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
     display: block;
     max-width: 100%;
     height: auto;
@@ -105,6 +136,7 @@
 
 /* ─── Components Layer (reusable primitives) ─────────────── */
 @layer components {
+
   /* Container helper */
   .container-prose {
     @apply container max-w-4xl;
@@ -114,9 +146,11 @@
   .section {
     @apply py-16 md:py-20 lg:py-24;
   }
+
   .section-sm {
     @apply py-10 md:py-12 lg:py-16;
   }
+
   .section-lg {
     @apply py-20 md:py-28 lg:py-32;
   }
@@ -125,9 +159,10 @@
   .card {
     @apply bg-bg-elevated border border-border rounded-xl shadow-sm;
     transition: box-shadow var(--duration) var(--ease-out),
-                transform var(--duration) var(--ease-out),
-                border-color var(--duration) var(--ease-out);
+      transform var(--duration) var(--ease-out),
+      border-color var(--duration) var(--ease-out);
   }
+
   .card:hover {
     @apply shadow-md border-border-strong;
     transform: translateY(-2px);
@@ -145,6 +180,7 @@
     background-clip: text;
     color: transparent;
   }
+
   .text-gradient-hope {
     background: linear-gradient(135deg, var(--action-400), var(--action-600));
     -webkit-background-clip: text;
@@ -161,26 +197,51 @@
   .badge {
     @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium;
   }
+
   .badge-brand {
-    @apply bg-brand-100 text-brand-700 dark:bg-brand-900/40 dark:text-brand-200;
+    @apply bg-brand-100 text-brand-700 dark:text-brand-200;
+    background-color: color-mix(in oklab, var(--brand-900) 40%, transparent);
   }
+
   .badge-health {
-    @apply bg-health-100 text-health-700 dark:bg-health-900/40 dark:text-health-200;
+    @apply bg-health-100 text-health-700 dark:text-health-200;
+    background-color: var(--health-100);
   }
+
+  .dark .badge-health,
+  [data-theme="dark"] .badge-health {
+    background-color: color-mix(in oklab, var(--health-900) 40%, transparent);
+  }
+
   .badge-action {
-    @apply bg-action-100 text-action-700 dark:bg-action-900/40 dark:text-action-200;
+    @apply text-action-700 dark:text-action-200;
+    background-color: var(--action-100);
   }
+
+  .dark .badge-action,
+  [data-theme="dark"] .badge-action {
+    background-color: color-mix(in oklab, var(--action-900) 40%, transparent);
+  }
+
   .badge-neutral {
-    @apply bg-neutral-100 text-neutral-700 dark:bg-neutral-900/40 dark:text-neutral-200;
+    @apply text-neutral-700 dark:text-neutral-200;
+    background-color: var(--neutral-100);
+  }
+
+  .dark .badge-neutral,
+  [data-theme="dark"] .badge-neutral {
+    background-color: color-mix(in oklab, var(--neutral-900) 40%, transparent);
   }
 }
 
 /* ─── Utilities Layer (helpers) ──────────────────────────── */
 @layer utilities {
+
   /* Hide scrollbar but keep scroll */
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
@@ -190,9 +251,11 @@
   .aspect-hero {
     aspect-ratio: 21 / 9;
   }
+
   .aspect-story {
     aspect-ratio: 4 / 3;
   }
+
   .aspect-square {
     aspect-ratio: 1 / 1;
   }

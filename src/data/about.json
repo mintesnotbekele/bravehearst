@@ -1,0 +1,141 @@
+{
+  "hero": {
+    "title": "Fighting Cancer with Compassion",
+    "subtitle": "Every patient deserves dignity, hope, and access to quality care",
+    "description": "Since 2015, Bravehearts of Ethiopia has been transforming cancer care across Ethiopia—providing treatment, education, and unwavering support to patients and families facing their toughest battles.",
+    "stats": [
+      {
+        "value": "12,500+",
+        "label": "Patients Supported",
+        "icon": "users"
+      },
+      {
+        "value": "85%",
+        "label": "Early Detection Rate",
+        "icon": "activity"
+      },
+      {
+        "value": "45",
+        "label": "Partner Clinics",
+        "icon": "building"
+      },
+      {
+        "value": "98%",
+        "label": "Family Satisfaction",
+        "icon": "heart"
+      }
+    ]
+  },
+  "mission": {
+    "title": "Our Mission",
+    "statement": "To provide comprehensive, compassionate cancer care and awareness programs that improve survival rates and quality of life for all Ethiopians affected by cancer.",
+    "image": "/images/about/mission.jpg"
+  },
+  "vision": {
+    "title": "Our Vision",
+    "statement": "A future where every Ethiopian has equal access to world-class cancer prevention, early detection, treatment, and support—regardless of location or economic status.",
+    "image": "/images/about/vision.jpg"
+  },
+  "values": [
+    {
+      "title": "Compassion",
+      "description": "Every patient is treated with dignity, empathy, and respect throughout their journey.",
+      "icon": "heart"
+    },
+    {
+      "title": "Excellence",
+      "description": "We maintain the highest standards in medical care, education, and support services.",
+      "icon": "award"
+    },
+    {
+      "title": "Accessibility",
+      "description": "Quality cancer care should reach every community, urban and rural alike.",
+      "icon": "map"
+    },
+    {
+      "title": "Empowerment",
+      "description": "We equip patients and families with knowledge, resources, and hope.",
+      "icon": "trending-up"
+    },
+    {
+      "title": "Collaboration",
+      "description": "We partner with global experts, local clinics, and communities to maximize impact.",
+      "icon": "users"
+    },
+    {
+      "title": "Innovation",
+      "description": "We embrace new technologies and approaches to improve outcomes and expand reach.",
+      "icon": "lightbulb"
+    }
+  ],
+  "history": {
+    "title": "Our Journey",
+    "introduction": "Founded by Dr. Abeba Tesfaye after losing her sister to preventable cervical cancer, Bravehearts began as a small awareness campaign in Addis Ababa. Today, we're Ethiopia's leading nonprofit cancer support organization.",
+    "milestones": [
+      {
+        "year": "2015",
+        "title": "Foundation",
+        "description": "Established with a mission to improve cancer awareness in underserved communities"
+      },
+      {
+        "year": "2017",
+        "title": "First Mobile Clinic",
+        "description": "Launched mobile screening units reaching rural areas previously without access"
+      },
+      {
+        "year": "2019",
+        "title": "Treatment Fund Created",
+        "description": "Established financial support program covering treatment costs for 500+ patients annually"
+      },
+      {
+        "year": "2021",
+        "title": "National Partnership",
+        "description": "Became official partner with Ethiopian Ministry of Health for cancer prevention"
+      },
+      {
+        "year": "2023",
+        "title": "Regional Expansion",
+        "description": "Opened 4 regional support centers and trained 200+ community health workers"
+      },
+      {
+        "year": "2024",
+        "title": "Digital Health Launch",
+        "description": "Introduced telemedicine consultations and AI-assisted early detection tools"
+      }
+    ]
+  },
+  "team": {
+    "title": "Leadership Team",
+    "description": "Our team combines medical expertise, nonprofit management excellence, and lived experience with cancer's impact on families and communities.",
+    "members": [
+      {
+        "name": "Dr. Abeba Tesfaye",
+        "role": "Founder & Executive Director",
+        "bio": "Oncologist with 15+ years of experience. Founded Bravehearts after personal loss inspired her mission to transform cancer care in Ethiopia.",
+        "image": "/images/team/abeba.jpg",
+        "linkedin": "#"
+      },
+      {
+        "name": "Solomon Getachew",
+        "role": "Director of Programs",
+        "bio": "Public health specialist who designed our community outreach model, now reaching 2M+ people annually.",
+        "image": "/images/team/solomon.jpg",
+        "linkedin": "#"
+      },
+      {
+        "name": "Dr. Hanna Alemayehu",
+        "role": "Medical Director",
+        "bio": "Leading cancer researcher coordinating clinical partnerships and treatment protocols across 45 partner facilities.",
+        "image": "/images/team/hanna.jpg",
+        "linkedin": "#"
+      },
+      {
+        "name": "Yonas Bekele",
+        "role": "Director of Development",
+        "bio": "Former social entrepreneur building sustainable funding models and strategic partnerships.",
+        "image": "/images/team/yonas.jpg",
+        "linkedin": "#"
+      }
+    ]
+  }
+}
