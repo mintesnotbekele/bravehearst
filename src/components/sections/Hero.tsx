@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useTransform, Variants } from "framer-motion";
 import { Heart, ArrowRight, Shield, Users, Stethoscope,
          Play, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -14,7 +14,7 @@ const ICON_MAP: Record<string, React.ElementType> = {
   Shield, Users, Stethoscope, Heart,
 };
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 24 },
   visible: (i: number) => ({
     opacity: 1,

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Metadata } from "next";
+
 import Link from "next/link";
 import {
   Mail, Phone, Briefcase, Newspaper, Users, Building2,
@@ -9,13 +9,14 @@ import {
   //Facebook,
   //Twitter, Instagram, Linkedin, 
   ArrowRight, CheckCircle,
+  LucideIcon,
 } from "lucide-react";
-import contactData from "@/data/contact.json";
+
 import { cn } from "@/lib/utils";
 import { getContactsData } from "@/data/data";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 
-const iconMap: Record<string, any> = {
+const iconMap: Record<string, LucideIcon> = {
   mail: Mail,
   phone: Phone,
   briefcase: Briefcase,
@@ -26,12 +27,6 @@ const iconMap: Record<string, any> = {
   stethoscope: Stethoscope,
 };
 
-const socialIconMap: Record<string, any> = {
-  // Facebook,
-  // Twitter,
-  // Instagram,
-  // LinkedIn: Linkedin,
-};
 
 export default function ContactPage() {
 
@@ -171,9 +166,9 @@ export default function ContactPage() {
                 <div className="mx-auto max-w-3xl">
                   <div className="text-center mb-12">
                     <div className="badge badge-brand mb-4 mx-auto">Send a Message</div>
-                    <h2 className="mb-4">We'd Love to Hear From You</h2>
+                    <h2 className="mb-4">We&apos;d Love to Hear From You</h2>
                     <p className="text-lg text-text-muted">
-                      Fill out the form below and we'll get back to you within 24 hours.
+                      Fill out the form below and we&apos;ll get back to you within 24 hours.
                     </p>
                   </div>
       
@@ -185,7 +180,7 @@ export default function ContactPage() {
                         </div>
                         <h3 className="text-2xl font-bold mb-3">Message Sent!</h3>
                         <p className="text-text-muted">
-                          Thank you for reaching out. We'll respond within 24 hours.
+                          Thank you for reaching out. We&apos;ll respond within 24 hours.
                         </p>
                       </div>
                     ) : (

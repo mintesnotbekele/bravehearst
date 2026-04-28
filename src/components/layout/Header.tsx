@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, Variants } from "framer-motion";
 import {
   Menu,
   X,
@@ -13,12 +13,12 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { NAV_ITEMS, SITE_CONFIG } from "@/lib/constants";
+import { NAV_ITEMS } from "@/lib/constants";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import type { NavItem } from "@/types";
 
 // ─── Animation Variants ───────────────────────────────────
-const mobileMenuVariants = {
+const mobileMenuVariants: Variants = {
   hidden: {
     opacity: 0,
     height: 0,
@@ -31,7 +31,7 @@ const mobileMenuVariants = {
   },
 };
 
-const dropdownVariants = {
+const dropdownVariants: Variants = {
   hidden: {
     opacity: 0,
     y: -8,
@@ -46,7 +46,7 @@ const dropdownVariants = {
   },
 };
 
-const mobileItemVariants = {
+const mobileItemVariants: Variants = {
   hidden: { opacity: 0, x: -12 },
   visible: (i: number) => ({
     opacity: 1,

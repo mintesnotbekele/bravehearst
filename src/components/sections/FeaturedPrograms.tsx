@@ -5,10 +5,11 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { Stethoscope, HandHeart, BookOpen, Home,
-         ArrowRight, CheckCircle } from "lucide-react";
+         ArrowRight } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { getFeaturedPrograms, getHomepageData } from "@/data/data";
 import { cn } from "@/lib/utils";
+import { Variants } from "framer-motion";
 
 const ICON_MAP: Record<string, React.ElementType> = {
   Stethoscope, HandHeart, BookOpen, Home,
@@ -34,11 +35,15 @@ const stagger = {
   visible: { transition: { staggerChildren: 0.1, delayChildren: 0.15 } },
 };
 
-const cardVariant = {
+const cardVariant: Variants = {
   hidden: { opacity: 0, y: 28 },
   visible: {
-    opacity: 1, y: 0,
-    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.55,
+      ease: [0.22, 1, 0.36, 1],
+    },
   },
 };
 
@@ -118,7 +123,7 @@ export function FeaturedPrograms() {
           animate={isInView ? "visible" : "hidden"}
           className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4"
         >
-          {programs.map((program, idx) => {
+          {programs.map((program) => {
             const Icon = ICON_MAP[program.icon] ?? Stethoscope;
             const status = STATUS_MAP[program.status];
 

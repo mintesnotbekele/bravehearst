@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  Phone, Mail, MapPin, Clock, Heart,
+  Phone, MapPin, Clock, Heart,
   Stethoscope, HandHeart, BookOpen, Home,
   ArrowRight, CheckCircle, Shield, MessageCircle,
 } from "lucide-react";

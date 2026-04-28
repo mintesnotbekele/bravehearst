@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, Variants } from "framer-motion";
 import {
   Users, Stethoscope, TrendingUp, Heart,
   MapPin, BookOpen,
@@ -36,14 +36,14 @@ const VALUE_COLOR_MAP: Record<string, string> = {
   action: "text-action-600 dark:text-action-500",
 };
 
-const stagger = {
+const stagger: Variants = {
   hidden: {},
   visible: {
     transition: { staggerChildren: 0.08, delayChildren: 0.1 },
   },
 };
 
-const cardVariant = {
+const cardVariant: Variants = {
   hidden: { opacity: 0, y: 32 },
   visible: {
     opacity: 1,

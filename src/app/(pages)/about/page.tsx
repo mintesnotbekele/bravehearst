@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+
 import {
   Heart, Target, Eye, Award, Mail,
    ArrowRight, CheckCircle, Users,
@@ -18,27 +18,11 @@ export const metadata: Metadata = {
     "Learn about the Bravehearts of Ethiopia Cancer Foundation — our story, mission, leadership team, and the partners who make our work possible.",
 };
 
-// ─── Animated section wrapper ─────────────────────────────
-function FadeSection({
-  children,
-  className,
-  delay = 0,
-}: {
-  children: React.ReactNode;
-  className?: string;
-  delay?: number;
-}) {
-  return (
-    <div className={className}>
-      {children}
-    </div>
-  );
-}
+
 
 // ─── Team card ────────────────────────────────────────────
 function TeamCard({
-  member,
-  variant = "default",
+  member
 }: {
   member: {
     id: string;
@@ -209,7 +193,7 @@ export default function AboutPage() {
                 </p>
                 <p>
                   Together with Dr. Hirut Bekele, a gynecologic oncologist who had
-                  witnessed the same tragedy in women's health wards, Dr. Tesfaye
+                  witnessed the same tragedy in women&apos;s health wards, Dr. Tesfaye
                   established Bravehearts with a simple mandate: bring cancer
                   awareness, early detection, and dignified care to every Ethiopian
                   who needs it — regardless of income, location, or circumstance.
@@ -217,7 +201,7 @@ export default function AboutPage() {
                 <p>
                   What began as a two-person operation running weekend screening
                   camps has grown into a nationwide organization with 85 staff and
-                  volunteers, four core programs, and partnerships with Ethiopia's
+                  volunteers, four core programs, and partnerships with Ethiopia&apos;s
                   leading healthcare institutions and international NGOs. Since 2019,
                   we have screened over 12,400 people, supported more than 4,800
                   patients, and educated over 2 million community members.
@@ -320,7 +304,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-3 text-text-muted">
               Our leadership team brings together clinical expertise, public health
-              experience, and deep commitment to Ethiopia's communities.
+              experience, and deep commitment to Ethiopia&apos;s communities.
             </p>
           </div>
 

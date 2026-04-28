@@ -3,7 +3,7 @@
 import { useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, Variants } from "framer-motion";
 import { ArrowRight, MapPin, Quote } from "lucide-react";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { getFeaturedStories, getHomepageData } from "@/data/data";
@@ -29,7 +29,7 @@ const stagger = {
   visible: { transition: { staggerChildren: 0.12, delayChildren: 0.2 } },
 };
 
-const cardVariant = {
+const cardVariant: Variants = {
   hidden: { opacity: 0, y: 28 },
   visible: {
     opacity: 1, y: 0,
