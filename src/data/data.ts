@@ -48,8 +48,10 @@ export function getProgramBySlug(slug: string) {
 }
 
 export function getFeaturedPrograms() {
-  const featuredIds = homepageData.programs.featured;
-  return programsData.programs.filter((p) => featuredIds.includes(p.id));
+  const featuredPrograms = homepageData.programs.featured;
+  return programsData.programs.filter((p) =>
+    featuredPrograms.some((featured) => featured.id === p.id)
+  );
 }
 
 // ─── Stories ──────────────────────────────────────────────

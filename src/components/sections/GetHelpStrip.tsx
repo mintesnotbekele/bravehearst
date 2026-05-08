@@ -84,7 +84,7 @@ export function GetHelpStrip() {
             >
               {/* Phone CTA */}
               <a
-                href={`tel:${getHelp.phone.replace(/\s+/g, "")}`}
+                href={`tel:${getHelp?.phone?.replace(/\s+/g, "")}`}
                 className={cn(
                   "group flex w-full items-center gap-4 rounded-2xl bg-white p-5 shadow-lg",
                   "transition-all hover:shadow-xl hover:scale-[1.02] no-underline lg:w-auto lg:min-w-[280px]"

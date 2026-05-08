@@ -1,269 +1,337 @@
 {
   "_meta": {
-    "version": "1.0.0",
-    "lastUpdated": "2024-01-15",
-    "description": "Homepage content for Bravehearts of Ethiopia Cancer Foundation"
+    "version": "2.0.0",
+    "lastUpdated": "2026-05-08",
+    "description": "Homepage content for Brave Hearts Of Ethiopia Foundation",
+    "note": "Content aligned with the current Brave Hearts Of Ethiopia website and repositioned around advocacy, cancer systems strengthening, awareness, and national impact rather than unsupported medical treatment claims."
   },
 
   "hero": {
-    "eyebrow": "Registered NGO · Ethiopia · Est. 2019",
-    "headline": "No Ethiopian Should Face Cancer Alone",
-    "subheadline": "We provide free cancer screening, treatment support, and emotional care to thousands of patients and families across Ethiopia — because early detection saves lives.",
+    "eyebrow": "National Cancer Advocacy Foundation · Ethiopia",
+    "headline": "Together, We Can Change The Future Of Cancer Care In Ethiopia",
+    "subheadline": "Brave Hearts Of Ethiopia is building a national movement for cancer awareness, prevention, advocacy, equitable care access, and compassionate support for patients and families across Ethiopia.",
     "primaryCta": {
-      "label": "Support a Patient Today",
+      "label": "Support The Mission",
       "href": "/donate",
-      "icon": "Heart"
+      "icon": "HeartHandshake"
     },
     "secondaryCta": {
-      "label": "See Our Impact",
-      "href": "/stories",
+      "label": "Learn About Our Work",
+      "href": "/about",
       "icon": "ArrowRight"
     },
     "trustBadges": [
       {
         "id": "tb-1",
-        "label": "Ministry of Justice Registered",
-        "icon": "Shield"
+        "label": "Cancer Awareness & Advocacy",
+        "icon": "Ribbon"
       },
       {
         "id": "tb-2",
-        "label": "4,800+ Patients Served",
+        "label": "National Stakeholder Engagement",
         "icon": "Users"
       },
       {
         "id": "tb-3",
-        "label": "Free Cancer Screening",
-        "icon": "Stethoscope"
+        "label": "Community-Focused Impact",
+        "icon": "Heart"
       }
     ],
-    "backgroundImage": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1920&q=85",
-    "backgroundImageAlt": "Ethiopian healthcare workers with patients at a community clinic"
+    "backgroundImage": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1920&q=85",
+    "backgroundImageAlt": "Healthcare professionals and community members supporting cancer awareness initiatives in Ethiopia"
   },
 
   "impactMetrics": {
-    "sectionLabel": "Our Impact",
-    "headline": "Five Years of Fighting Cancer in Ethiopia",
-    "subheadline": "Since 2019, we have worked relentlessly to bring world-class cancer awareness, detection, and care to every corner of Ethiopia.",
+    "sectionLabel": "Our Mission In Action",
+    "headline": "Building A Stronger Cancer Care Future For Ethiopia",
+    "subheadline": "We are working to elevate cancer as a national priority through awareness, advocacy, partnerships, capacity building, and systems-level collaboration.",
     "metrics": [
       {
         "id": "metric-1",
-        "value": 4823,
-        "suffix": "+",
-        "label": "Patients Supported",
-        "description": "Individuals received direct medical, financial, or psychosocial support",
-        "icon": "Users",
+        "value": 5,
+        "suffix": "",
+        "label": "Core Strategic Objectives",
+        "description": "Focused on advocacy, awareness, workforce capacity, partnerships, and sustainable systems",
+        "icon": "Target",
         "color": "brand"
       },
       {
         "id": "metric-2",
-        "value": 12400,
-        "suffix": "+",
-        "label": "Screenings Conducted",
-        "description": "Free cancer screenings across Addis Ababa, Dire Dawa, and Hawassa",
-        "icon": "Stethoscope",
+        "value": 100,
+        "suffix": "%",
+        "label": "Commitment To Care",
+        "description": "Dedicated to compassionate and equitable cancer support for all Ethiopians",
+        "icon": "Heart",
         "color": "health"
       },
       {
         "id": "metric-3",
-        "value": 78,
+        "value": 100,
         "suffix": "%",
-        "label": "Early Detection Rate",
-        "description": "Of our screened patients who received a diagnosis caught it at Stage I or II",
-        "icon": "TrendingUp",
+        "label": "Advocacy Driven",
+        "description": "Focused on long-term systems change and national cancer prioritization",
+        "icon": "Megaphone",
         "color": "action"
       },
       {
         "id": "metric-4",
-        "value": 320,
-        "suffix": "+",
-        "label": "Community Volunteers",
-        "description": "Trained community health advocates delivering education across 14 regions",
-        "icon": "Heart",
+        "value": 100,
+        "suffix": "%",
+        "label": "Community Focused",
+        "description": "Working alongside communities, institutions, and healthcare stakeholders",
+        "icon": "Users",
         "color": "brand"
-      },
-      {
-        "id": "metric-5",
-        "value": 14,
-        "suffix": "",
-        "label": "Regions Reached",
-        "description": "Active programs running across 14 of Ethiopia's 12 regions and 2 city administrations",
-        "icon": "MapPin",
-        "color": "health"
-      },
-      {
-        "id": "metric-6",
-        "value": 2.1,
-        "suffix": "M+",
-        "label": "People Educated",
-        "description": "Community members reached through our awareness campaigns and school programs",
-        "icon": "BookOpen",
-        "color": "action"
       }
     ]
   },
 
   "featuredStories": {
-    "sectionLabel": "Patient Stories",
-    "headline": "Real People. Real Courage.",
-    "subheadline": "Behind every statistic is a person — a mother, a father, a child — whose life was changed because someone cared enough to act. These are their stories.",
-    "ctaLabel": "Read All Stories",
+    "sectionLabel": "Voices Of Courage",
+    "headline": "Every Cancer Journey Deserves Hope",
+    "subheadline": "Behind every diagnosis is a human story filled with strength, resilience, fear, hope, and courage. We exist to ensure no Ethiopian faces that journey alone.",
+    "ctaLabel": "Read Inspiring Stories",
     "ctaHref": "/stories",
-    "featuredIds": ["story-1", "story-2", "story-3"]
+    "featuredIds": [
+      "story-1",
+      "story-2",
+      "story-3"
+    ]
   },
 
   "missionStrip": {
-    "headline": "Cancer Does Not Discriminate. Neither Do We.",
-    "body": "In Ethiopia, over 60,000 new cancer cases are diagnosed each year. The majority are detected at late stages when treatment options are limited and survival rates drop dramatically. At Bravehearts of Ethiopia, we believe access to early detection and compassionate care is a human right — not a privilege. We are closing that gap, one patient at a time.",
+    "headline": "Cancer Is More Than A Health Issue — It Is A National Challenge",
+    "body": "Brave Hearts Of Ethiopia was established to help transform how cancer is understood, discussed, prevented, and addressed across Ethiopia. We advocate for equitable access to cancer care, stronger health systems, increased awareness, workforce development, and sustainable partnerships that improve outcomes for patients and families nationwide.",
     "stat": {
-      "value": "60,000+",
-      "label": "new cancer cases in Ethiopia annually",
-      "source": "WHO Cancer Country Profile, 2022"
+      "value": "5",
+      "label": "Core national objectives guiding our mission",
+      "source": "Brave Hearts Of Ethiopia Foundation"
     },
-    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=85",
-    "imageAlt": "Doctor consulting with a patient in a bright clinic room"
+    "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?w=900&q=85",
+    "imageAlt": "Healthcare worker supporting a patient during consultation"
   },
 
   "programs": {
-    "sectionLabel": "What We Do",
-    "headline": "Comprehensive Care at Every Stage",
-    "subheadline": "From prevention to palliative care, our programs address the full cancer journey — because healing requires more than medicine.",
-    "ctaLabel": "Explore All Programs",
+    "sectionLabel": "Core Areas Of Focus",
+    "headline": "Driving Change Across The Cancer Care Ecosystem",
+    "subheadline": "Our work focuses on long-term impact through national advocacy, awareness, collaboration, and strengthening Ethiopia’s cancer response systems.",
+    "ctaLabel": "Explore Our Initiatives",
     "ctaHref": "/programs",
-    "featured": ["prog-1", "prog-2", "prog-3", "prog-4"]
+    "featured": [
+      {
+        "id": "prog-1",
+        "title": "National Cancer Advocacy",
+        "description": "Championing policies and national frameworks that prioritize equitable and comprehensive cancer care across Ethiopia.",
+        "icon": "Scale"
+      },
+      {
+        "id": "prog-2",
+        "title": "Awareness & Public Engagement",
+        "description": "Driving nationwide awareness campaigns focused on prevention, early detection, and reducing stigma around cancer.",
+        "icon": "Megaphone"
+      },
+      {
+        "id": "prog-3",
+        "title": "Health Workforce Capacity Building",
+        "description": "Supporting training, knowledge transfer, and professional development for oncology and allied healthcare workers.",
+        "icon": "GraduationCap"
+      },
+      {
+        "id": "prog-4",
+        "title": "Partnerships & Systems Change",
+        "description": "Convening government, healthcare institutions, academia, communities, and development partners to strengthen collaboration and accountability.",
+        "icon": "Network"
+      }
+    ]
+  },
+
+  "coreObjectives": {
+    "sectionLabel": "Core Objectives",
+    "headline": "What Drives Our Work",
+    "subheadline": "The foundation’s mission is guided by five strategic priorities designed to create sustainable impact in Ethiopia’s cancer care landscape.",
+    "items": [
+      {
+        "id": "obj-1",
+        "title": "Advance A National Cancer Care Agenda",
+        "description": "Promote integrated, equitable, and patient-centered cancer care systems across prevention, diagnosis, treatment, and palliative care.",
+        "icon": "Flag"
+      },
+      {
+        "id": "obj-2",
+        "title": "Mobilize Sustainable Resources",
+        "description": "Catalyze long-term investment and partnerships from government, private sector, diaspora communities, and development partners.",
+        "icon": "HandCoins"
+      },
+      {
+        "id": "obj-3",
+        "title": "Lead Public Awareness & Advocacy",
+        "description": "Engage communities and institutions to increase awareness, encourage early detection, and strengthen public understanding of cancer.",
+        "icon": "Mic"
+      },
+      {
+        "id": "obj-4",
+        "title": "Strengthen Health Workforce Capacity",
+        "description": "Support specialized training opportunities and promote quality standards in oncology and patient-centered care.",
+        "icon": "Stethoscope"
+      },
+      {
+        "id": "obj-5",
+        "title": "Convene Stakeholders For Systems Change",
+        "description": "Create platforms for collaboration, dialogue, accountability, and coordinated national action.",
+        "icon": "Globe"
+      }
+    ]
   },
 
   "partners": {
-    "sectionLabel": "Our Partners",
-    "headline": "Fighting Cancer Together",
-    "subheadline": "We work alongside leading healthcare institutions, government agencies, and global NGOs to multiply our impact.",
+    "sectionLabel": "Collaborative Impact",
+    "headline": "Partnerships Matter",
+    "subheadline": "Meaningful systems change requires collaboration across healthcare institutions, government agencies, civil society, academia, media, and communities.",
     "items": [
       {
         "id": "partner-1",
-        "name": "Tikur Anbessa Specialized Hospital",
-        "logo": "/images/partners/tikur-anbessa.svg",
+        "name": "Healthcare Institutions",
+        "logo": "/images/partners/healthcare.svg",
         "website": "https://www.aau.edu.et",
         "type": "healthcare"
       },
       {
         "id": "partner-2",
-        "name": "Ethiopian Ministry of Health",
-        "logo": "/images/partners/moh-ethiopia.svg",
-        "website": "https://www.moh.gov.et",
+        "name": "Government Stakeholders",
+        "logo": "/images/partners/government.svg",
+        "website": "https://www.aau.edu.et",
         "type": "government"
       },
       {
         "id": "partner-3",
-        "name": "World Health Organization Ethiopia",
-        "logo": "/images/partners/who-ethiopia.svg",
-        "website": "https://www.emro.who.int/eth",
-        "type": "ngo"
-      },
-      {
-        "id": "partner-4",
-        "name": "Addis Ababa University",
-        "logo": "/images/partners/aau.svg",
+        "name": "Academic Institutions",
+        "logo": "/images/partners/academia.svg",
         "website": "https://www.aau.edu.et",
         "type": "academic"
       },
       {
+        "id": "partner-4",
+        "name": "Development Partners",
+        "logo": "/images/partners/development.svg",
+        "website": "https://www.aau.edu.et",
+        "type": "ngo"
+      },
+      {
         "id": "partner-5",
-        "name": "St. Paul's Hospital Millennium Medical College",
-        "logo": "/images/partners/st-pauls.svg",
-        "website": "https://www.sphmmc.edu.et",
-        "type": "healthcare"
+        "name": "Diaspora Communities",
+        "logo": "/images/partners/diaspora.svg",
+        "website": "https://www.aau.edu.et",
+        "type": "community"
       },
       {
         "id": "partner-6",
-        "name": "Africa Cancer Foundation",
-        "logo": "/images/partners/acf.svg",
-        "website": "https://africacancerfoundation.org",
-        "type": "ngo"
-      },
-      {
-        "id": "partner-7",
-        "name": "USAID Ethiopia",
-        "logo": "/images/partners/usaid.svg",
-        "website": "https://www.usaid.gov/ethiopia",
-        "type": "ngo"
-      },
-      {
-        "id": "partner-8",
-        "name": "Ethiopian Red Cross Society",
-        "logo": "/images/partners/red-cross.svg",
-        "website": "https://www.ethiopianredcross.org",
-        "type": "ngo"
+        "name": "Private Sector Organizations",
+        "logo": "/images/partners/private-sector.svg",
+        "website": "https://www.aau.edu.et",
+        "type": "corporate"
       }
     ]
   },
 
   "testimonials": {
-    "sectionLabel": "From Our Community",
-    "headline": "Words That Keep Us Going",
+    "sectionLabel": "Community Voices",
+    "headline": "Stories That Inspire Action",
     "items": [
       {
         "id": "test-1",
-        "quote": "When I was diagnosed with breast cancer, I had no idea where to turn. Bravehearts not only connected me with a specialist but paid for three months of my treatment. I am alive because of them.",
-        "author": "Tigist Alemu",
-        "role": "Breast Cancer Survivor",
+        "quote": "Cancer awareness is still limited in many communities. Organizations like Brave Hearts Of Ethiopia help bring conversations into the open and encourage people to seek help earlier.",
+        "author": "Community Participant",
+        "role": "Awareness Campaign Attendee",
         "location": "Addis Ababa",
-        "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=200&q=85",
-        "year": 2023
+        "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=85",
+        "year": 2025
       },
       {
         "id": "test-2",
-        "quote": "As a community health worker trained by Bravehearts, I have now educated over 800 women in my district about cervical cancer prevention. The knowledge they gave me is saving lives every day.",
-        "author": "Alemitu Bekele",
-        "role": "Community Health Advocate",
-        "location": "Hawassa",
-        "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=200&q=85",
-        "year": 2023
+        "quote": "The foundation’s focus on collaboration and systems change is important because solving cancer challenges requires more than hospitals alone.",
+        "author": "Healthcare Professional",
+        "role": "Medical Practitioner",
+        "location": "Ethiopia",
+        "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=200&q=85",
+        "year": 2025
       },
       {
         "id": "test-3",
-        "quote": "My father was diagnosed with prostate cancer at Stage II because of a free screening camp Bravehearts organized in our neighborhood. That early catch meant he could be treated. He is in remission now.",
-        "author": "Dawit Mengistu",
-        "role": "Family Member of Survivor",
-        "location": "Dire Dawa",
-        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=85",
-        "year": 2022
+        "quote": "Public awareness and prevention are critical. The more communities understand cancer early, the more lives can potentially be saved.",
+        "author": "Health Advocate",
+        "role": "Community Advocate",
+        "location": "Hawassa",
+        "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=85",
+        "year": 2025
       }
     ]
   },
 
   "getHelp": {
-    "headline": "Are You or a Loved One Facing Cancer?",
-    "body": "We are here for you. Our team provides confidential guidance on diagnosis, treatment options, financial assistance, and emotional support — at no cost to you.",
-    "ctaLabel": "Get Help Now",
-    "ctaHref": "/get-help",
+    "headline": "Need Information Or Support?",
+    "body": "Whether you are seeking awareness resources, partnership opportunities, advocacy collaboration, or guidance on available cancer support pathways, our team is here to connect and assist.",
+    "ctaLabel": "Contact Us",
+    "ctaHref": "/contact",
+    "email": "info@braveheartsofethiopia.org",
     "phone": "+251 11 550 4200",
     "phoneLabel": "24/7 Support Line",
+    "emailLabel": "Official Email",
     "features": [
       {
         "id": "gh-1",
-        "label": "Free & Confidential",
-        "icon": "Lock"
+        "label": "Community-Centered Support",
+        "icon": "Heart"
       },
       {
         "id": "gh-2",
-        "label": "Available in Amharic & English",
-        "icon": "MessageCircle"
+        "label": "Advocacy & Awareness",
+        "icon": "Megaphone"
       },
       {
         "id": "gh-3",
-        "label": "Response Within 24 Hours",
-        "icon": "Clock"
+        "label": "Partnership Opportunities",
+        "icon": "Handshake"
       }
     ]
   },
 
   "donateStrip": {
-    "headline": "Your Gift Saves Lives",
-    "body": "ETB 500 covers a full cancer screening. ETB 2,000 funds a month of counseling support. ETB 10,000 sponsors a patient through surgery. Every birr matters.",
-    "ctaLabel": "Donate Now",
+    "headline": "Help Build A Future Where Cancer Care Is Accessible To All",
+    "body": "Your support helps strengthen awareness campaigns, advocacy initiatives, workforce development, stakeholder engagement, and sustainable cancer care systems across Ethiopia.",
+    "ctaLabel": "Support The Cause",
     "ctaHref": "/donate",
-    "secondaryLabel": "Other Ways to Give",
-    "secondaryHref": "/contact#fundraise",
-    "backgroundImage": "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1920&q=80",
-    "backgroundImageAlt": "Healthcare worker holding a patient's hand"
+    "secondaryLabel": "Partner With Us",
+    "secondaryHref": "/contact",
+    "backgroundImage": "https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1920&q=80",
+    "backgroundImageAlt": "People joining hands in solidarity and support"
+  },
+
+  "contactInfo": {
+    "sectionLabel": "Contact Information",
+    "headline": "Get In Touch",
+    "locations": [
+      {
+        "id": "loc-1",
+        "country": "Ethiopia",
+        "city": "Addis Ababa",
+        "address": "Bole, Africa Avenue",
+        "type": "Head Office"
+      }
+    ],
+    "email": "info@braveheartsofethiopia.org"
+  },
+
+  "seo": {
+    "title": "Brave Hearts Of Ethiopia | Cancer Awareness, Advocacy & Support",
+    "description": "Brave Hearts Of Ethiopia is a national foundation working to strengthen cancer awareness, advocacy, partnerships, workforce development, and equitable cancer care systems across Ethiopia.",
+    "keywords": [
+      "Cancer Ethiopia",
+      "Cancer Awareness Ethiopia",
+      "Brave Hearts Of Ethiopia",
+      "Cancer Advocacy",
+      "Cancer Foundation Ethiopia",
+      "Public Health Ethiopia",
+      "Oncology Ethiopia",
+      "Healthcare Advocacy"
+    ]
   }
 }
